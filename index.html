@@ -1,0 +1,2975 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="प्रगती फूड्स - शुद्धता, गुणवत्ता आणि आरोग्याचा विश्वास. ग्रामीण महाराष्ट्रातील हक्काचा पिठाचा ब्रँड.">
+  <title>Pragati Foods - शुद्धता, गुणवत्ता आणि आरोग्याचा विश्वास</title>
+  
+  <!-- Google Fonts for Premium Indian/Modern Look -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* CSS CUSTOM PROPERTIES (Brand Palette) */
+    :root {
+      --color-green-primary: #4a7c3f;
+      --color-green-dark: #355c2c;
+      --color-green-light: #e8f0e5;
+      --color-beige-primary: #f5e6c8;
+      --color-beige-light: #fdfbf7;
+      --color-beige-dark: #e8d7b5;
+      --color-brown-primary: #8b5e3c;
+      --color-brown-dark: #5e3f28;
+      --color-yellow-accent: #f9d94e;
+      --color-yellow-light: #fef8dc;
+      --color-white: #ffffff;
+      --color-text-dark: #2f2115;
+      --color-text-muted: #6b5747;
+      
+      --font-display: 'Poppins', 'Noto Sans Devanagari', sans-serif;
+      --font-body: 'Poppins', 'Noto Sans Devanagari', sans-serif;
+      
+      --shadow-soft: 0 8px 24px rgba(74, 124, 63, 0.08);
+      --shadow-medium: 0 16px 36px rgba(139, 94, 60, 0.12);
+      --shadow-glass: 0 8px 32px 0 rgba(74, 124, 63, 0.1);
+      
+      --border-radius-sm: 8px;
+      --border-radius-md: 16px;
+      --border-radius-lg: 28px;
+      --border-radius-pill: 50px;
+      
+      --transition-smooth: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* BASE STYLES & RESET */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--color-beige-light);
+      color: var(--color-text-dark);
+      font-size: 18px;
+      line-height: 1.6;
+      overflow-x: hidden;
+      /* Mobile layout adjustments */
+      padding-top: 64px; /* sticky bar offset */
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--color-brown-dark);
+      line-height: 1.25;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 12px;
+      position: relative;
+      display: inline-block;
+    }
+
+    h2::after {
+      content: '';
+      position: absolute;
+      left: 50%;
+      bottom: -8px;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 4px;
+      background-color: var(--color-green-primary);
+      border-radius: var(--border-radius-sm);
+    }
+
+    p {
+      font-size: 18px;
+      color: var(--color-text-muted);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul, ol {
+      list-style: none;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* UTILITY CLASSES */
+    .section-padding {
+      padding: 70px 24px;
+      text-align: center;
+    }
+    
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 12px 32px;
+      font-size: 18px;
+      font-weight: 600;
+      border-radius: var(--border-radius-pill);
+      border: none;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      font-family: var(--font-display);
+    }
+
+    .btn-primary {
+      background-color: var(--color-green-primary);
+      color: var(--color-white);
+    }
+
+    .btn-primary:hover, .btn-primary:active {
+      background-color: var(--color-green-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background-color: var(--color-beige-primary);
+      color: var(--color-brown-dark);
+      border: 2px solid var(--color-brown-primary);
+    }
+
+    .btn-secondary:hover, .btn-secondary:active {
+      background-color: var(--color-white);
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background-color: #25D366;
+      color: var(--color-white);
+      gap: 10px;
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.3);
+    }
+
+    .btn-whatsapp:hover, .btn-whatsapp:active {
+      background-color: #1ebe57;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(74, 124, 63, 0.15);
+      border-radius: var(--border-radius-md);
+      box-shadow: var(--shadow-glass);
+    }
+
+    /* ANIMATIONS - SCROLL FADE IN */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ----------------------------------------- */
+    /* STICKY LANGUAGE BAR (TOP) */
+    /* ----------------------------------------- */
+    .sticky-lang-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 64px;
+      background-color: rgba(253, 251, 247, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      border-bottom: 2px solid var(--color-beige-dark);
+    }
+
+    .sticky-logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-display);
+      font-weight: 800;
+      color: var(--color-green-primary);
+      font-size: 20px;
+    }
+
+    .sticky-logo span {
+      font-size: 24px;
+    }
+
+    .lang-btn-group-sticky {
+      display: flex;
+      gap: 8px;
+    }
+
+    .lang-btn-sticky {
+      min-height: 44px;
+      padding: 6px 14px;
+      font-size: 15px;
+      font-weight: 600;
+      border-radius: var(--border-radius-pill);
+      border: 2px solid var(--color-beige-dark);
+      background-color: var(--color-white);
+      color: var(--color-brown-primary);
+      cursor: pointer;
+      font-family: var(--font-display);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      transition: var(--transition-smooth);
+    }
+
+    .lang-btn-sticky.active {
+      background-color: var(--color-green-primary);
+      color: var(--color-white);
+      border-color: var(--color-green-primary);
+      box-shadow: 0 2px 8px rgba(74, 124, 63, 0.3);
+    }
+
+    /* ----------------------------------------- */
+    /* 1. HERO SECTION */
+    /* ----------------------------------------- */
+    .hero {
+      position: relative;
+      min-height: calc(100vh - 64px);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px 80px 20px;
+      background: linear-gradient(135deg, #f5e6c8 0%, #fef8dc 40%, #f9d94e 100%);
+      overflow: hidden;
+      text-align: center;
+    }
+
+    /* SVG Grain Noise Overlay */
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    /* Floating Particles Container */
+    .particles-container {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .particle {
+      position: absolute;
+      background-color: var(--color-yellow-accent);
+      border-radius: 50%;
+      opacity: 0;
+      animation: floatParticle linear infinite;
+    }
+
+    @keyframes floatParticle {
+      0% {
+        transform: translateY(105vh) translateX(0) scale(1);
+        opacity: 0;
+      }
+      10% {
+        opacity: 0.6;
+      }
+      90% {
+        opacity: 0.6;
+      }
+      100% {
+        transform: translateY(-10vh) translateX(var(--drift)) scale(1.3);
+        opacity: 0;
+      }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      max-width: 700px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      background-color: var(--color-green-light);
+      color: var(--color-green-dark);
+      padding: 8px 18px;
+      border-radius: var(--border-radius-pill);
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      border: 1px solid rgba(74, 124, 63, 0.2);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      animation: pulseSoft 2s infinite;
+    }
+
+    @keyframes pulseSoft {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+      100% { transform: scale(1); }
+    }
+
+    .hero-title {
+      font-size: 54px;
+      font-weight: 900;
+      color: var(--color-brown-dark);
+      margin-bottom: 16px;
+      text-shadow: 0 2px 4px rgba(139, 94, 60, 0.1);
+    }
+
+    .hero-tagline {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--color-green-primary);
+      margin-bottom: 12px;
+      line-height: 1.3;
+    }
+
+    .hero-subtagline {
+      font-size: 19px;
+      color: var(--color-text-muted);
+      margin-bottom: 36px;
+      font-weight: 500;
+    }
+
+    .hero-cta-btn {
+      padding: 16px 40px;
+      font-size: 20px;
+      box-shadow: 0 8px 24px rgba(74, 124, 63, 0.25);
+    }
+
+    /* Scroll indicator arrow */
+    .scroll-indicator {
+      position: absolute;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: var(--color-brown-primary);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .scroll-indicator span {
+      margin-top: 4px;
+      font-size: 24px;
+      animation: bounceArrow 1.6s infinite;
+    }
+
+    @keyframes bounceArrow {
+      0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+      }
+      40% {
+        transform: translateY(-8px);
+      }
+      60% {
+        transform: translateY(-4px);
+      }
+    }
+
+    /* ----------------------------------------- */
+    /* 2. LANGUAGE SELECTOR SECTION */
+    /* ----------------------------------------- */
+    .section-lang {
+      background-color: var(--color-beige-primary);
+      padding: 50px 24px;
+      border-bottom: 3px solid var(--color-beige-dark);
+      border-top: 3px solid var(--color-beige-dark);
+    }
+
+    .lang-heading {
+      font-size: 24px;
+      color: var(--color-brown-dark);
+      margin-bottom: 24px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .lang-buttons-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .lang-btn-large {
+      min-height: 56px;
+      border-radius: var(--border-radius-md);
+      border: 3px solid var(--color-beige-dark);
+      background-color: var(--color-white);
+      color: var(--color-brown-dark);
+      font-weight: 700;
+      font-size: 18px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      font-family: var(--font-display);
+      transition: var(--transition-smooth);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .lang-btn-large .flag {
+      font-size: 22px;
+    }
+
+    .lang-btn-large.active {
+      background-color: var(--color-green-primary);
+      color: var(--color-white);
+      border-color: var(--color-green-primary);
+      box-shadow: 0 4px 15px rgba(74, 124, 63, 0.25);
+    }
+
+    /* ----------------------------------------- */
+    /* 3. ABOUT US SECTION */
+    /* ----------------------------------------- */
+    .about-section {
+      background-color: var(--color-beige-light);
+    }
+
+    .about-text {
+      max-width: 800px;
+      margin: 0 auto 40px auto;
+      font-size: 20px;
+      line-height: 1.7;
+    }
+
+    .about-badges-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .about-badge-card {
+      padding: 24px;
+      border-radius: var(--border-radius-md);
+      transition: var(--transition-smooth);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .about-badge-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-medium);
+    }
+
+    .about-badge-icon {
+      font-size: 40px;
+      margin-bottom: 12px;
+    }
+
+    .about-badge-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--color-green-primary);
+    }
+
+    /* ----------------------------------------- */
+    /* 4. PRODUCTS SECTION (SWIPE CAROUSEL) */
+    /* ----------------------------------------- */
+    .products-section {
+      background: linear-gradient(180deg, var(--color-beige-light) 0%, var(--color-yellow-light) 100%);
+      overflow: hidden;
+    }
+
+    .products-subheading {
+      margin-bottom: 40px;
+      font-size: 17px;
+      font-weight: 500;
+      color: var(--color-green-primary);
+    }
+
+    /* Mobile view: Swipe Carousel */
+    .carousel-container-outer {
+      position: relative;
+      margin: 0 -24px; /* bleed to screen edge */
+      padding: 0 24px 20px 24px;
+    }
+
+    .products-carousel {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      gap: 20px;
+      padding-bottom: 20px;
+      scrollbar-width: none; /* Hide scrollbar for Firefox */
+    }
+
+    .products-carousel::-webkit-scrollbar {
+      display: none; /* Hide scrollbar for Chrome/Safari */
+    }
+
+    .product-card {
+      flex: 0 0 85%;
+      max-width: 320px;
+      scroll-snap-align: center;
+      border-radius: var(--border-radius-lg);
+      padding: 28px 24px;
+      border: 2px solid rgba(74, 124, 63, 0.2);
+      background-color: var(--color-white);
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition-smooth);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .product-card:hover {
+      box-shadow: var(--shadow-medium);
+      border-color: var(--color-green-primary);
+    }
+
+    .product-visual {
+      height: 150px;
+      width: 100%;
+      background: var(--color-yellow-light);
+      border-radius: var(--border-radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px dashed var(--color-yellow-accent);
+      transition: var(--transition-smooth);
+      overflow: hidden;
+      padding: 8px;
+      margin-bottom: 16px;
+    }
+
+    .product-visual.emoji-visual {
+      font-size: 60px;
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      margin: 0 auto 16px auto;
+    }
+
+    .product-visual img {
+      max-height: 100%;
+      max-width: 100%;
+      object-fit: contain;
+      border-radius: 4px;
+    }
+
+    .product-card:hover .product-visual {
+      transform: scale(1.05) translateY(-2px);
+      background: var(--color-green-light);
+      border-color: var(--color-green-primary);
+    }
+
+    .product-title {
+      font-size: 22px;
+      color: var(--color-brown-dark);
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    .product-desc {
+      font-size: 16px;
+      color: var(--color-text-muted);
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+
+    .btn-toggle-info {
+      width: 100%;
+      min-height: 48px;
+      border: 2px solid var(--color-green-primary);
+      color: var(--color-green-primary);
+      background-color: transparent;
+      border-radius: var(--border-radius-pill);
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .btn-toggle-info:hover, .btn-toggle-info:active {
+      background-color: var(--color-green-primary);
+      color: var(--color-white);
+    }
+
+    /* Expandable Details Area */
+    .product-details {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, opacity 0.3s ease;
+      text-align: left;
+    }
+
+    .product-card.expanded .product-details {
+      max-height: 600px;
+      opacity: 1;
+      margin-top: 24px;
+      border-top: 1px dashed var(--color-beige-dark);
+      padding-top: 20px;
+    }
+
+    .detail-group {
+      margin-bottom: 16px;
+    }
+
+    .detail-label {
+      font-weight: 700;
+      color: var(--color-green-dark);
+      font-size: 16px;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .detail-list {
+      padding-left: 8px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .detail-list li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 4px;
+      color: var(--color-text-dark);
+    }
+
+    .detail-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--color-brown-primary);
+      font-weight: bold;
+    }
+
+    .badge-shelf-life {
+      display: inline-block;
+      background-color: var(--color-yellow-light);
+      color: var(--color-brown-dark);
+      padding: 4px 12px;
+      border-radius: var(--border-radius-sm);
+      font-weight: 700;
+      font-size: 15px;
+      border: 1px solid var(--color-yellow-accent);
+    }
+
+    /* Carousel Navigation Indicators */
+    .carousel-indicators {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .indicator-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--color-beige-dark);
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .indicator-dot.active {
+      background-color: var(--color-green-primary);
+      width: 24px;
+      border-radius: 5px;
+    }
+
+    /* Swipe Instruction Banner */
+    .swipe-instruction {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--color-text-muted);
+      margin-bottom: 12px;
+      font-weight: 600;
+      animation: pulseSwipe 1.8s infinite;
+    }
+
+    @keyframes pulseSwipe {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(6px); }
+    }
+
+    /* ----------------------------------------- */
+    /* 5. BENEFITS & USES SECTION (GRID) */
+    /* ----------------------------------------- */
+    .benefits-section {
+      background-color: var(--color-beige-light);
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .benefit-card {
+      padding: 24px;
+      border-radius: var(--border-radius-md);
+      transition: var(--transition-smooth);
+      text-align: left;
+      border-left: 5px solid var(--color-green-primary);
+    }
+
+    .benefit-card:hover {
+      transform: scale(1.02);
+    }
+
+    .benefit-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .benefit-icon {
+      font-size: 32px;
+      background-color: var(--color-green-light);
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .benefit-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--color-brown-dark);
+    }
+
+    .benefit-desc {
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    /* ----------------------------------------- */
+    /* 6. STORAGE & SHELF LIFE SECTION */
+    /* ----------------------------------------- */
+    .storage-section {
+      background-color: var(--color-white);
+    }
+
+    .premium-badge {
+      display: inline-block;
+      background-color: var(--color-yellow-light);
+      color: var(--color-brown-dark);
+      font-weight: 700;
+      padding: 6px 16px;
+      border-radius: var(--border-radius-sm);
+      font-size: 16px;
+      border: 1px solid var(--color-yellow-accent);
+      margin-bottom: 30px;
+    }
+
+    .storage-content-wrapper {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+
+    /* Responsive Table Styles */
+    .table-container {
+      overflow-x: auto;
+      border-radius: var(--border-radius-md);
+      border: 2px solid var(--color-beige-dark);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .storage-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 17px;
+    }
+
+    .storage-table th {
+      background-color: var(--color-green-primary);
+      color: var(--color-white);
+      padding: 16px 20px;
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .storage-table td {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--color-beige-dark);
+      background-color: var(--color-beige-light);
+    }
+
+    .storage-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .storage-table tr:nth-child(even) td {
+      background-color: var(--color-white);
+    }
+
+    .table-prod-name {
+      font-weight: 700;
+      color: var(--color-brown-dark);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Tips list */
+    .storage-tips-card {
+      padding: 30px 24px;
+      text-align: left;
+    }
+
+    .storage-tips-title {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: var(--color-brown-dark);
+      border-bottom: 2px dashed var(--color-beige-dark);
+      padding-bottom: 10px;
+    }
+
+    .tips-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .tip-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 17px;
+    }
+
+    .tip-icon {
+      font-size: 24px;
+      background-color: var(--color-yellow-light);
+      padding: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+    }
+
+    .tip-text {
+      padding-top: 4px;
+      color: var(--color-text-dark);
+    }
+
+    /* ----------------------------------------- */
+    /* 7. GRAIN CLEANING MACHINE */
+    /* ----------------------------------------- */
+    .machine-section {
+      background: linear-gradient(180deg, var(--color-white) 0%, var(--color-beige-primary) 100%);
+    }
+
+    /* Flow Layout */
+    .flow-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      margin: 40px auto;
+      max-width: 600px;
+    }
+
+    .step-node {
+      width: 100%;
+      max-width: 280px;
+      padding: 24px;
+      border-radius: var(--border-radius-md);
+      background-color: var(--color-white);
+      border: 2px solid var(--color-green-primary);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      z-index: 2;
+    }
+
+    .step-badge {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: var(--color-green-primary);
+      color: var(--color-white);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 2px 14px;
+      border-radius: var(--border-radius-pill);
+      text-transform: uppercase;
+    }
+
+    .step-icon {
+      font-size: 36px;
+      margin-bottom: 8px;
+    }
+
+    .step-title {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--color-brown-dark);
+      margin-bottom: 4px;
+    }
+
+    .step-desc {
+      font-size: 15px;
+      color: var(--color-text-muted);
+    }
+
+    /* Animated connector arrows */
+    .flow-connector {
+      height: 48px;
+      width: 8px;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .flow-line {
+      width: 4px;
+      height: 100%;
+      background: repeating-linear-gradient(
+        to bottom,
+        var(--color-green-primary),
+        var(--color-green-primary) 8px,
+        transparent 8px,
+        transparent 16px
+      );
+      animation: dashScroll 1s linear infinite;
+    }
+
+    @keyframes dashScroll {
+      to {
+        background-position: 0 16px;
+      }
+    }
+
+    /* Feature Highlights grid */
+    .machine-features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 40px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .machine-feature-card {
+      padding: 20px;
+      border-radius: var(--border-radius-md);
+      background-color: var(--color-white);
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(139, 94, 60, 0.1);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+    }
+
+    .machine-feat-icon {
+      font-size: 28px;
+      background-color: var(--color-green-light);
+      padding: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .machine-feat-text {
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--color-brown-dark);
+    }
+
+    /* ----------------------------------------- */
+    /* 8. WHY CHOOSE US SECTION */
+    /* ----------------------------------------- */
+    .why-section {
+      background-color: var(--color-beige-light);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 40px;
+    }
+
+    .why-card {
+      padding: 24px 16px;
+      border-radius: var(--border-radius-md);
+      text-align: center;
+      border-bottom: 4px solid var(--color-beige-dark);
+      transition: var(--transition-smooth);
+    }
+
+    .why-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--color-green-primary);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .why-card-icon {
+      font-size: 38px;
+      margin-bottom: 12px;
+    }
+
+    .why-card-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--color-brown-dark);
+    }
+
+    /* ----------------------------------------- */
+    /* 9. CONTACT SECTION */
+    /* ----------------------------------------- */
+    .contact-section {
+      background-color: var(--color-white);
+    }
+
+    .contact-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      max-width: 600px;
+      margin: 40px auto 0 auto;
+    }
+
+    .contact-card {
+      padding: 24px;
+      border-radius: var(--border-radius-md);
+      background-color: var(--color-beige-light);
+      border: 1px solid var(--color-beige-dark);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .contact-card-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--color-green-primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .contact-val {
+      font-size: 19px;
+      font-weight: 600;
+      color: var(--color-brown-dark);
+    }
+
+    /* Custom Map Mockup styling */
+    .map-mockup-container {
+      width: 100%;
+      height: 220px;
+      border-radius: var(--border-radius-md);
+      background-color: #d8ece5;
+      position: relative;
+      overflow: hidden;
+      border: 2px solid var(--color-beige-dark);
+      box-shadow: var(--shadow-soft);
+    }
+
+    /* Abstract map elements inside */
+    .map-road-1 {
+      position: absolute;
+      top: 30%;
+      left: -10%;
+      width: 120%;
+      height: 18px;
+      background-color: var(--color-white);
+      transform: rotate(15deg);
+    }
+
+    .map-road-2 {
+      position: absolute;
+      top: -10%;
+      left: 45%;
+      width: 18px;
+      height: 120%;
+      background-color: var(--color-white);
+      transform: rotate(-10deg);
+    }
+
+    .map-river {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 40px;
+      background-color: #a5d3e8;
+    }
+
+    .map-pin {
+      position: absolute;
+      top: 40%;
+      left: 48%;
+      transform: translate(-50%, -50%);
+      font-size: 40px;
+      z-index: 5;
+      animation: pinBounce 1.5s infinite alternate;
+    }
+
+    @keyframes pinBounce {
+      0% { transform: translate(-50%, -50%) translateY(0); }
+      100% { transform: translate(-50%, -50%) translateY(-10px); }
+    }
+
+    .map-label {
+      position: absolute;
+      top: 60%;
+      left: 48%;
+      transform: translateX(-50%);
+      background-color: var(--color-brown-dark);
+      color: var(--color-white);
+      padding: 4px 10px;
+      border-radius: var(--border-radius-sm);
+      font-size: 11px;
+      font-weight: bold;
+      z-index: 5;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      white-space: nowrap;
+    }
+
+    .map-overlay-btn {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(74, 124, 63, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 6;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .map-overlay-btn:hover {
+      background-color: rgba(74, 124, 63, 0.3);
+    }
+
+    .map-btn-content {
+      background-color: var(--color-white);
+      color: var(--color-brown-dark);
+      padding: 12px 24px;
+      border-radius: var(--border-radius-pill);
+      font-weight: 700;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 16px;
+      border: 2px solid var(--color-green-primary);
+    }
+
+    .qr-note-card {
+      background-color: var(--color-yellow-light);
+      border: 2px dashed var(--color-yellow-accent);
+      padding: 20px;
+      border-radius: var(--border-radius-md);
+      font-weight: 600;
+      color: var(--color-brown-dark);
+      font-size: 17px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    /* ----------------------------------------- */
+    /* 10. FOOTER */
+    /* ----------------------------------------- */
+    .footer {
+      background-color: var(--color-brown-dark);
+      color: var(--color-beige-primary);
+      padding: 50px 24px 30px 24px;
+      text-align: center;
+      border-top: 4px solid var(--color-yellow-accent);
+    }
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: var(--font-display);
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--color-yellow-accent);
+      margin-bottom: 8px;
+    }
+
+    .footer-tagline {
+      font-size: 16px;
+      color: var(--color-beige-dark);
+      margin-bottom: 30px;
+      font-style: italic;
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 30px;
+      border-bottom: 1px solid rgba(245, 230, 200, 0.15);
+      padding-bottom: 24px;
+    }
+
+    .footer-nav-link {
+      font-size: 16px;
+      color: var(--color-beige-primary);
+      font-weight: 600;
+      transition: var(--transition-smooth);
+    }
+
+    .footer-nav-link:hover {
+      color: var(--color-yellow-accent);
+    }
+
+    .footer-socials {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .social-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: rgba(245, 230, 200, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      color: var(--color-beige-primary);
+      transition: var(--transition-smooth);
+    }
+
+    .social-icon:hover {
+      background-color: var(--color-green-primary);
+      color: var(--color-white);
+      transform: translateY(-3px);
+    }
+
+    .footer-rights {
+      font-size: 14px;
+      color: var(--color-beige-dark);
+    }
+
+    /* ----------------------------------------- */
+    /* FLOATING ACTIONS */
+    /* ----------------------------------------- */
+    /* WhatsApp Floating Button */
+    .whatsapp-floating {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 60px;
+      height: 60px;
+      background-color: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-white);
+      font-size: 32px;
+      box-shadow: 0 4px 16px rgba(37, 211, 102, 0.45);
+      z-index: 999;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+      animation: pulseWhatsapp 2s infinite;
+    }
+
+    .whatsapp-floating:hover {
+      transform: scale(1.1);
+      background-color: #1ebe57;
+    }
+
+    @keyframes pulseWhatsapp {
+      0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+      }
+      70% {
+        box-shadow: 0 0 0 16px rgba(37, 211, 102, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+
+    /* Back To Top Floating Button */
+    .back-to-top {
+      position: fixed;
+      bottom: 24px;
+      left: 24px;
+      width: 52px;
+      height: 52px;
+      background-color: var(--color-brown-primary);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-white);
+      font-size: 24px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+      z-index: 999;
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s ease, transform 0.4s ease;
+      border: 2px solid var(--color-beige-primary);
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .back-to-top:hover {
+      background-color: var(--color-green-primary);
+      transform: translateY(-4px);
+    }
+
+    /* ----------------------------------------- */
+    /* MEDIA QUERIES (DESKTOP & TABLET OPTIMIZATIONS) */
+    /* ----------------------------------------- */
+    @media (min-width: 600px) {
+      .about-badges-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .why-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+      .why-card {
+        padding: 30px 20px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      body {
+        padding-top: 72px; /* sticky bar offset */
+      }
+      
+      .sticky-lang-bar {
+        height: 72px;
+        padding: 0 40px;
+      }
+
+      .sticky-logo {
+        font-size: 24px;
+      }
+
+      .lang-btn-sticky {
+        padding: 8px 18px;
+        font-size: 16px;
+      }
+
+      .hero {
+        min-height: calc(100vh - 72px);
+        padding: 60px 40px;
+      }
+
+      .hero-title {
+        font-size: 72px;
+      }
+
+      .hero-tagline {
+        font-size: 34px;
+      }
+
+      .hero-subtagline {
+        font-size: 22px;
+      }
+
+      .section-padding {
+        padding: 90px 40px;
+      }
+
+      h2 {
+        font-size: 40px;
+      }
+
+      h2::after {
+        width: 80px;
+        height: 5px;
+      }
+
+      .lang-buttons-grid {
+        gap: 20px;
+      }
+
+      /* Desktop Grid for Products */
+      .carousel-container-outer {
+        margin: 0;
+        padding: 0;
+      }
+
+      .swipe-instruction, .carousel-indicators {
+        display: none !important;
+      }
+
+      .products-carousel {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        overflow-x: visible;
+        scroll-snap-type: none;
+      }
+
+      .product-card {
+        flex: unset;
+        max-width: unset;
+        width: 100%;
+        scroll-snap-align: unset;
+        padding: 36px 28px;
+      }
+
+      .benefits-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+      }
+
+      .storage-content-wrapper {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: 40px;
+        align-items: start;
+      }
+
+      .flow-container {
+        flex-direction: row;
+        max-width: 100%;
+        justify-content: center;
+        gap: 0;
+        margin: 50px auto;
+      }
+
+      .step-node {
+        flex: 1;
+        max-width: 250px;
+      }
+
+      .flow-connector {
+        width: 48px;
+        height: 8px;
+      }
+
+      .flow-line {
+        width: 100%;
+        height: 4px;
+        background: repeating-linear-gradient(
+          to right,
+          var(--color-green-primary),
+          var(--color-green-primary) 8px,
+          transparent 8px,
+          transparent 16px
+        );
+        animation: dashScrollRight 1s linear infinite;
+      }
+
+      @keyframes dashScrollRight {
+        to {
+          background-position: 16px 0;
+        }
+      }
+
+      .machine-features-grid {
+        grid-template-columns: repeat(4, 1fr);
+        max-width: 1000px;
+      }
+
+      .contact-grid {
+        flex-direction: row;
+        max-width: 1000px;
+        justify-content: center;
+        align-items: stretch;
+      }
+
+      .contact-card {
+        flex: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- STICKY TOP LANGUAGE SELECTOR -->
+  <nav class="sticky-lang-bar">
+    <div class="sticky-logo">
+      <span>🌾</span> Pragati Foods
+    </div>
+    <div class="lang-btn-group-sticky">
+      <button class="lang-btn-sticky active" onclick="switchLanguage('mr')">🇮🇳 मराठी</button>
+      <button class="lang-btn-sticky" onclick="switchLanguage('hi')">🇮🇳 हिंदी</button>
+      <button class="lang-btn-sticky" onclick="switchLanguage('en')">🇬🇧 English</button>
+    </div>
+  </nav>
+
+  <!-- 1. HERO SECTION -->
+  <header class="hero" id="home">
+    <div class="particles-container" id="particlesContainer"></div>
+    <div class="hero-content">
+      <span class="hero-badge" data-key="hero_badge">★ premium rural brand ★</span>
+      <h1 class="hero-title">Pragati Foods</h1>
+      <p class="hero-tagline" data-key="hero_tagline">शुद्धता, गुणवत्ता आणि आरोग्याचा विश्वास</p>
+      <p class="hero-subtagline" data-key="hero_subtagline">Farm Fresh • Healthy Choice</p>
+      <a href="#products" class="btn btn-primary hero-cta-btn" data-key="hero_cta">उत्पादने पहा →</a>
+    </div>
+    <div class="scroll-indicator" onclick="document.getElementById('lang-section').scrollIntoView();">
+      <span data-key="scroll_down">▼</span>
+    </div>
+  </header>
+
+  <!-- 2. LANGUAGE SELECTOR (SECTION IN FLOW) -->
+  <section class="section-lang" id="lang-section">
+    <div class="container">
+      <h3 class="lang-heading" data-key="lang_heading">आपली भाषा निवडा / Choose Your Language</h3>
+      <div class="lang-buttons-grid">
+        <button class="lang-btn-large active" onclick="switchLanguage('mr')">
+          <span class="flag">🇮🇳</span>
+          <span>मराठी</span>
+        </button>
+        <button class="lang-btn-large" onclick="switchLanguage('hi')">
+          <span class="flag">🇮🇳</span>
+          <span>हिंदी</span>
+        </button>
+        <button class="lang-btn-large" onclick="switchLanguage('en')">
+          <span class="flag">🇬🇧</span>
+          <span>English</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. ABOUT US SECTION -->
+  <section class="section-padding about-section" id="about">
+    <div class="container fade-in">
+      <h2 data-key="about_heading">प्रगती फूड्स बद्दल</h2>
+      <div style="height: 30px;"></div>
+      <p class="about-text" data-key="about_text">
+        प्रगती फूड्स हा एक विश्वासू स्थानिक पिठाचा ब्रँड आहे, जो तुमच्या कुटुंबासाठी शुद्ध, स्वच्छ आणि शेतातून थेट आणलेले धान्याचे पदार्थ देण्यास कटिबद्ध आहे. आमचा असा विश्वास आहे की प्रत्येक जेवण पौष्टिक आणि प्रत्येक घटक प्रामाणिक असावा.
+      </p>
+      
+      <div class="about-badges-grid">
+        <div class="about-badge-card glass-card">
+          <div class="about-badge-icon">🌾</div>
+          <div class="about-badge-title" data-key="about_badge_natural">100% नैसर्गिक</div>
+        </div>
+        <div class="about-badge-card glass-card">
+          <div class="about-badge-icon">🏭</div>
+          <div class="about-badge-title" data-key="about_badge_hygienic">स्वच्छ प्रक्रिया</div>
+        </div>
+        <div class="about-badge-card glass-card">
+          <div class="about-badge-icon">❤️</div>
+          <div class="about-badge-title" data-key="about_badge_trusted">कुटुंब विश्वासू</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PRODUCTS SECTION -->
+  <section class="section-padding products-section" id="products">
+    <div class="container fade-in">
+      <h2 data-key="products_heading">आमची उत्पादने</h2>
+      <div style="height: 15px;"></div>
+      <p class="products-subheading" data-key="products_subheading">तपशील पाहण्यासाठी कार्डवरील 'अधिक माहिती +' वर टॅप करा</p>
+      
+      <!-- Mobile swipe notification banner -->
+      <div class="swipe-instruction">
+        <span data-key="swipe_tip">👈 डावीकडे किंवा उजवीकडे स्वाइप करा</span>
+      </div>
+
+      <div class="carousel-container-outer">
+        <div class="products-carousel" id="productsCarousel">
+          
+          <!-- Card 1: Bajri Flour -->
+          <div class="product-card">
+            <div class="product-visual">
+              <img src="bajra_flour.jpg" alt="Pragati Foods Bajra Flour">
+            </div>
+            <div style="height: 12px;"></div>
+            <h3 class="product-title" data-key="p1_name">बाजरी पीठ (Bajri Flour)</h3>
+            <p class="product-desc" data-key="p1_desc">हिवाळ्यात उबदार, पचायला हलके, ऊर्जादायी</p>
+            <button class="btn-toggle-info" onclick="toggleCard(this)">
+              <span class="btn-text" data-key="more_info">अधिक माहिती +</span>
+            </button>
+            <div class="product-details">
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_benefits">✅ फायदे:</span></div>
+                <ul class="detail-list">
+                  <li data-key="p1_benefit1">शरीराला ऊर्जा देते</li>
+                  <li data-key="p1_benefit2">फायबरयुक्त आणि पचनास सोपे</li>
+                  <li data-key="p1_benefit3">हाडे मजबूत करते</li>
+                  <li data-key="p1_benefit4">वजन नियंत्रणात मदत</li>
+                  <li data-key="p1_benefit5">हिवाळ्यात शरीरासाठी उपयुक्त</li>
+                </ul>
+              </div>
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_uses">🍽️ वापर:</span></div>
+                <ul class="detail-list">
+                  <li data-key="p1_use1">पारंपरिक बाजरीची भाकरी</li>
+                  <li data-key="p1_use2">थालीपीठ आणि धिरडे</li>
+                  <li data-key="p1_use3">पौष्टिक बाजरीचे लाडू</li>
+                </ul>
+              </div>
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_nutrition">🥗 पोषण मूल्य:</span></div>
+                <ul class="detail-list">
+                  <li data-key="p1_nutr1">फायबर आणि प्रथिने</li>
+                  <li data-key="p1_nutr2">लोह (आयर्न) आणि कॅल्शियम</li>
+                </ul>
+              </div>
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_shelflife">📦 टिकण्याचा कालावधी:</span></div>
+                <span class="badge-shelf-life" data-key="p1_shelflife">4 महिने</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Juwar Flour -->
+          <div class="product-card">
+            <div class="product-visual">
+              <img src="juwar_flour.jpg" alt="Pragati Foods Juwar Flour">
+            </div>
+            <div style="height: 12px;"></div>
+            <h3 class="product-title" data-key="p2_name">ज्वारी पीठ (Juwar Flour)</h3>
+            <p class="product-desc" data-key="p2_desc">ग्लुटेन फ्री, मधुमेहींसाठी उत्तम</p>
+            <button class="btn-toggle-info" onclick="toggleCard(this)">
+              <span class="btn-text" data-key="more_info">अधिक माहिती +</span>
+            </button>
+            <div class="product-details">
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_benefits">✅ फायदे:</span></div>
+                <ul class="detail-list">
+                  <li data-key="p2_benefit1">100% ग्लुटेन फ्री</li>
+                  <li data-key="p2_benefit2">मधुमेह नियंत्रणात उपयुक्त</li>
+                  <li data-key="p2_benefit3">हृदय आरोग्यासाठी उत्तम</li>
+                  <li data-key="p2_benefit4">वजन कमी करण्यास फायदेशीर</li>
+                  <li data-key="p2_benefit5">पचनास अत्यंत हलके</li>
+                </ul>
+              </div>
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_uses">🍽️ वापर:</span></div>
+                <ul class="detail-list">
+                  <li data-key="p2_use1">मऊ ज्वारीची भाकरी</li>
+                  <li data-key="p2_use2">ज्वारीचा डोसा आणि धिरडे</li>
+                  <li data-key="p2_use3">पौष्टिक ज्वारीचा उपमा</li>
+                </ul>
+              </div>
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_nutrition">🥗 पोषण मूल्य:</span></div>
+                <ul class="detail-list">
+                  <li data-key="p2_nutr1">प्रथिने आणि फायबर</li>
+                  <li data-key="p2_nutr2">व्हिटॅमिन B आणि अँटीऑक्सिडंट्स</li>
+                </ul>
+              </div>
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_shelflife">📦 टिकण्याचा कालावधी:</span></div>
+                <span class="badge-shelf-life" data-key="p2_shelflife">3-4 महिने</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Makka Flour -->
+          <div class="product-card">
+            <div class="product-visual">
+              <img src="makka_flour.jpg" alt="Pragati Foods Makka Flour">
+            </div>
+            <div style="height: 12px;"></div>
+            <h3 class="product-title" data-key="p3_name">मक्याचे पीठ (Maize Flour)</h3>
+            <p class="product-desc" data-key="p3_desc">मुलांसाठी पौष्टिक, ऊर्जादायी</p>
+            <button class="btn-toggle-info" onclick="toggleCard(this)">
+              <span class="btn-text" data-key="more_info">अधिक माहिती +</span>
+            </button>
+            <div class="product-details">
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_benefits">✅ फायदे:</span></div>
+                <ul class="detail-list">
+                  <li data-key="p3_benefit1">भरपूर ऊर्जा देते</li>
+                  <li data-key="p3_benefit2">डोळ्यांच्या आरोग्यासाठी चांगले</li>
+                  <li data-key="p3_benefit3">पचनक्रिया सुधारते</li>
+                  <li data-key="p3_benefit4">मुलांच्या वाढीसाठी उत्तम</li>
+                  <li data-key="p3_benefit5">निरोगी वजनासाठी फायदेशीर</li>
+                </ul>
+              </div>
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_uses">🍽️ वापर:</span></div>
+                <ul class="detail-list">
+                  <li data-key="p3_use1">मक्क्याची रोटी</li>
+                  <li data-key="p3_use2">घरगुती कुरकुरीत नाचोज व स्नॅक्स</li>
+                  <li data-key="p3_use3">स्वादिष्ट मक्याचे पराठे</li>
+                </ul>
+              </div>
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_nutrition">🥗 पोषण मूल्य:</span></div>
+                <ul class="detail-list">
+                  <li data-key="p3_nutr1">कार्बोहायड्रेट्स आणि ऊर्जा</li>
+                  <li data-key="p3_nutr2">व्हिटॅमिन A आणि फायबर</li>
+                </ul>
+              </div>
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_shelflife">📦 टिकण्याचा कालावधी:</span></div>
+                <span class="badge-shelf-life" data-key="p3_shelflife">3 महिने</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: Wheat Atta -->
+          <div class="product-card">
+            <div class="product-visual">
+              <img src="wheat_atta.jpg" alt="Pragati Foods Wheat Atta">
+            </div>
+            <div style="height: 12px;"></div>
+            <h3 class="product-title" data-key="p4_name">गव्हाचे पीठ (Wheat Atta)</h3>
+            <p class="product-desc" data-key="p4_desc">रोजच्या स्वयंपाकासाठी शुद्ध गव्हाचे पीठ</p>
+            <button class="btn-toggle-info" onclick="toggleCard(this)">
+              <span class="btn-text" data-key="more_info">अधिक माहिती +</span>
+            </button>
+            <div class="product-details">
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_benefits">✅ फायदे:</span></div>
+                <ul class="detail-list">
+                  <li data-key="p4_benefit1">रोजच्या आहारासाठी सर्वोत्तम</li>
+                  <li data-key="p4_benefit2">तात्काळ ऊर्जा प्रदान करते</li>
+                  <li data-key="p4_benefit3">पचनक्रिया मजबूत करते</li>
+                  <li data-key="p4_benefit4">स्नायू बळकट करण्यास मदत</li>
+                  <li data-key="p4_benefit5">पोषक तत्वांनी समृद्ध</li>
+                </ul>
+              </div>
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_uses">🍽️ वापर:</span></div>
+                <ul class="detail-list">
+                  <li data-key="p4_use1">मऊ आणि फुगलेली पोळी (चपाती)</li>
+                  <li data-key="p4_use2">स्वादिष्ट पराठे आणि पुरी</li>
+                  <li data-key="p4_use3">घरगुती ब्रेड आणि नान</li>
+                </ul>
+              </div>
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_nutrition">🥗 पोषण मूल्य:</span></div>
+                <ul class="detail-list">
+                  <li data-key="p4_nutr1">प्रथिने आणि फायबर</li>
+                  <li data-key="p4_nutr2">लोह (आयर्न) आणि विटामिन्स</li>
+                </ul>
+              </div>
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_shelflife">📦 टिकण्याचा कालावधी:</span></div>
+                <span class="badge-shelf-life" data-key="p4_shelflife">4 महिने</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5: Khaman Flour -->
+          <div class="product-card">
+            <div class="product-visual">
+              <img src="khaman_flour.jpg" alt="Pragati Foods Khaman Flour">
+            </div>
+            <div style="height: 12px;"></div>
+            <h3 class="product-title" data-key="p5_name">खमण पीठ (Khaman Flour)</h3>
+            <p class="product-desc" data-key="p5_desc">झटपट खमण-ढोकळा, प्रथिनेयुक्त</p>
+            <button class="btn-toggle-info" onclick="toggleCard(this)">
+              <span class="btn-text" data-key="more_info">अधिक माहिती +</span>
+            </button>
+            <div class="product-details">
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_benefits">✅ फायदे:</span></div>
+                <ul class="detail-list">
+                  <li data-key="p5_benefit1">भरपूर प्रथिने (प्रोटीन)</li>
+                  <li data-key="p5_benefit2">पचायला अत्यंत हलके</li>
+                  <li data-key="p5_benefit3">स्नायूंच्या वाढीसाठी पोषक</li>
+                  <li data-key="p5_benefit4">झटपट आणि चविष्ट पर्याय</li>
+                  <li data-key="p5_benefit5">निरोगी पचन राखते</li>
+                </ul>
+              </div>
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_uses">🍽️ वापर:</span></div>
+                <ul class="detail-list">
+                  <li data-key="p5_use1">मऊ आणि जाळीदार खमण ढोकळा</li>
+                  <li data-key="p5_use2">खमण भजी किंवा वडे</li>
+                  <li data-key="p5_use3">खमण चिल्ला किंवा धिरडे</li>
+                </ul>
+              </div>
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_nutrition">🥗 पोषण मूल्य:</span></div>
+                <ul class="detail-list">
+                  <li data-key="p5_nutr1">प्रथिने (प्रोटीन)</li>
+                  <li data-key="p5_nutr2">फायबर आणि आवश्यक खनिजे</li>
+                </ul>
+              </div>
+              <div class="detail-group">
+                <div class="detail-label"><span data-key="label_shelflife">📦 टिकण्याचा कालावधी:</span></div>
+                <span class="badge-shelf-life" data-key="p5_shelflife">3 महिने</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Carousel navigation dots for mobile -->
+        <div class="carousel-indicators" id="carouselIndicators">
+          <div class="indicator-dot active" onclick="scrollCarouselTo(0)"></div>
+          <div class="indicator-dot" onclick="scrollCarouselTo(1)"></div>
+          <div class="indicator-dot" onclick="scrollCarouselTo(2)"></div>
+          <div class="indicator-dot" onclick="scrollCarouselTo(3)"></div>
+          <div class="indicator-dot" onclick="scrollCarouselTo(4)"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. BENEFITS & USES SECTION -->
+  <section class="section-padding benefits-section" id="benefits">
+    <div class="container fade-in">
+      <h2 data-key="benefits_heading">फायदे आणि उपयोग</h2>
+      <div style="height: 15px;"></div>
+      <p data-key="benefits_subheading">आमच्या पिठाचे आरोग्यासाठी विविध फायदे</p>
+      
+      <div class="benefits-grid">
+        
+        <!-- Benefit 1: Energy -->
+        <div class="benefit-card glass-card">
+          <div class="benefit-header">
+            <div class="benefit-icon">💪</div>
+            <div class="benefit-title" data-key="b1_title">ऊर्जा / Energy</div>
+          </div>
+          <p class="benefit-desc" data-key="b1_desc">शरीराला दिवसभर कार्यक्षम ठेवण्यासाठी भरपूर ऊर्जा मिळते.</p>
+        </div>
+
+        <!-- Benefit 2: Heart Health -->
+        <div class="benefit-card glass-card">
+          <div class="benefit-header">
+            <div class="benefit-icon">🫀</div>
+            <div class="benefit-title" data-key="b2_title">हृदय आरोग्य / Heart Health</div>
+          </div>
+          <p class="benefit-desc" data-key="b2_desc">फायबर आणि अँटीऑक्सिडंट्समुळे हृदय निरोगी राहते.</p>
+        </div>
+
+        <!-- Benefit 3: Strong Bones -->
+        <div class="benefit-card glass-card">
+          <div class="benefit-header">
+            <div class="benefit-icon">🦴</div>
+            <div class="benefit-title" data-key="b3_title">हाडे मजबूत / Strong Bones</div>
+          </div>
+          <p class="benefit-desc" data-key="b3_desc">कॅल्शियम आणि मिनरल्स हाडे बळकट करण्यास मदत करतात.</p>
+        </div>
+
+        <!-- Benefit 4: Kids Friendly -->
+        <div class="benefit-card glass-card">
+          <div class="benefit-header">
+            <div class="benefit-icon">🧒</div>
+            <div class="benefit-title" data-key="b4_title">मुलांसाठी / Kids Friendly</div>
+          </div>
+          <p class="benefit-desc" data-key="b4_desc">वाढत्या मुलांच्या शरीराला आवश्यक ती सर्व पोषणमूल्ये मिळतात.</p>
+        </div>
+
+        <!-- Benefit 5: Weight Control -->
+        <div class="benefit-card glass-card">
+          <div class="benefit-header">
+            <div class="benefit-icon">⚖️</div>
+            <div class="benefit-title" data-key="b5_title">वजन नियंत्रण / Weight Control</div>
+          </div>
+          <p class="benefit-desc" data-key="b5_desc">फायबरमुळे पोट जास्त वेळ भरलेले राहते व वजन नियंत्रणात राहते.</p>
+        </div>
+
+        <!-- Benefit 6: 100% Natural -->
+        <div class="benefit-card glass-card">
+          <div class="benefit-header">
+            <div class="benefit-icon">🌿</div>
+            <div class="benefit-title" data-key="b6_title">१०% नैसर्गिक / 100% Natural</div>
+          </div>
+          <p class="benefit-desc" data-key="b6_desc">कोणतीही रसायने किंवा भेसळ नसलेले थेट निसर्गाकडून आलेले पीठ.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. STORAGE & SHELF LIFE SECTION -->
+  <section class="section-padding storage-section" id="storage">
+    <div class="container fade-in">
+      <h2 data-key="storage_heading">साठवण व टिकण्याचा कालावधी</h2>
+      <div style="height: 24px;"></div>
+      <div>
+        <span class="premium-badge" data-key="storage_badge">Freshly Packed for Long Lasting Quality</span>
+      </div>
+
+      <div class="storage-content-wrapper">
+        <!-- Table container -->
+        <div class="table-container">
+          <table class="storage-table">
+            <thead>
+              <tr>
+                <th data-key="col_product">उत्पादन</th>
+                <th data-key="col_duration">टिकण्याचा कालावधी</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="table-prod-name"><span>🌾</span> <span data-key="p1_table_name">बाजरी पीठ</span></span></td>
+                <td data-key="p1_shelflife">4 महिने</td>
+              </tr>
+              <tr>
+                <td><span class="table-prod-name"><span>🌾</span> <span data-key="p2_table_name">ज्वारी पीठ</span></span></td>
+                <td data-key="p2_shelflife">3–4 महिने</td>
+              </tr>
+              <tr>
+                <td><span class="table-prod-name"><span>🌽</span> <span data-key="p3_table_name">मक्याचे पीठ</span></span></td>
+                <td data-key="p3_shelflife">3 महिने</td>
+              </tr>
+              <tr>
+                <td><span class="table-prod-name"><span>🫓</span> <span data-key="p4_table_name">गव्हाचे पीठ</span></span></td>
+                <td data-key="p4_shelflife">4 महिने</td>
+              </tr>
+              <tr>
+                <td><span class="table-prod-name"><span>🟡</span> <span data-key="p5_table_name">खमण पीठ</span></span></td>
+                <td data-key="p5_shelflife">3 महिने</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Tips Card -->
+        <div class="storage-tips-card glass-card">
+          <div class="storage-tips-title" data-key="storage_tip_title">सुरक्षित साठवणुकीसाठी टिप्स:</div>
+          <div class="tips-list">
+            <div class="tip-item">
+              <div class="tip-icon">❄️</div>
+              <div class="tip-text" data-key="st_cool_dry">थंड व कोरड्या ठिकाणी ठेवा</div>
+            </div>
+            <div class="tip-item">
+              <div class="tip-icon">☀️</div>
+              <div class="tip-text" data-key="st_sunlight">थेट सूर्यप्रकाशापासून दूर ठेवा</div>
+            </div>
+            <div class="tip-item">
+              <div class="tip-icon">🔒</div>
+              <div class="tip-text" data-key="st_airtight">पॅक उघडल्यानंतर हवाबंद डब्यात ठेवा</div>
+            </div>
+            <div class="tip-item">
+              <div class="tip-icon">💧</div>
+              <div class="tip-text" data-key="st_moisture">ओलावा व पाण्यापासून दूर ठेवा</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. GRAIN CLEANING MACHINE -->
+  <section class="section-padding machine-section" id="machinery">
+    <div class="container fade-in">
+      <h2 data-key="machine_heading">धान्य स्वच्छता यंत्र सेवा</h2>
+      <div style="height: 15px;"></div>
+      <p data-key="machine_subheading">आधुनिक यंत्राने शुद्ध, स्वच्छ धान्य</p>
+
+      <!-- Animated Process Flow -->
+      <div class="flow-container">
+        <!-- Step 1 -->
+        <div class="step-node">
+          <span class="step-badge" data-key="step1_title">पायरी १</span>
+          <div style="height: 10px;"></div>
+          <div class="step-icon">🌾</div>
+          <div class="step-title" data-key="step1_name">कच्चे धान्य (Raw Grain)</div>
+          <p class="step-desc" data-key="step1_desc">थेट शेतातून आलेले धान्य</p>
+        </div>
+
+        <!-- Arrow 1 -->
+        <div class="flow-connector">
+          <div class="flow-line"></div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-node">
+          <span class="step-badge" data-key="step2_title">पायरी २</span>
+          <div style="height: 10px;"></div>
+          <div class="step-icon">⚙️</div>
+          <div class="step-title" data-key="step2_name">यंत्राने स्वच्छता (Machine Cleaning)</div>
+          <p class="step-desc" data-key="step2_desc">आधुनिक मशीनद्वारे स्वच्छता</p>
+        </div>
+
+        <!-- Arrow 2 -->
+        <div class="flow-connector">
+          <div class="flow-line"></div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-node">
+          <span class="step-badge" data-key="step3_title">पायरी ३</span>
+          <div style="height: 10px;"></div>
+          <div class="step-icon">✨</div>
+          <div class="step-title" data-key="step3_name">शुद्ध धान्य (Pure Clean Grain)</div>
+          <p class="step-desc" data-key="step3_desc">दळण्यासाठी तयार स्वच्छ धान्य</p>
+        </div>
+      </div>
+
+      <!-- Feature highlights list with icons -->
+      <div class="machine-features-grid">
+        <div class="machine-feature-card">
+          <div class="machine-feat-icon">🧹</div>
+          <span class="machine-feat-text" data-key="feat_dust">धूळ काढणे (Dust Removal)</span>
+        </div>
+        <div class="machine-feature-card">
+          <div class="machine-feat-icon">🔬</div>
+          <span class="machine-feat-text" data-key="feat_process">आधुनिक प्रक्रिया (Modern Processing)</span>
+        </div>
+        <div class="machine-feature-card">
+          <div class="machine-feat-icon">💎</div>
+          <span class="machine-feat-text" data-key="feat_quality">उत्तम दर्जा (Premium Quality)</span>
+        </div>
+        <div class="machine-feature-card">
+          <div class="machine-feat-icon">🛡️</div>
+          <span class="machine-feat-text" data-key="feat_flour">स्वच्छ पीठ (Hygienic Flour)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. WHY CHOOSE US -->
+  <section class="section-padding why-section" id="why-us">
+    <div class="container fade-in">
+      <h2 data-key="why_heading">आम्हाला का निवडावे?</h2>
+      <div style="height: 15px;"></div>
+      <p data-key="why_subheading">गावकऱ्यांचा विश्वास आणि उत्कृष्ट गुणवत्ता</p>
+
+      <div class="why-grid">
+        <!-- Card 1 -->
+        <div class="why-card glass-card">
+          <div class="why-card-icon">✅</div>
+          <div class="why-card-title" data-key="wc_natural_full">100% नैसर्गिक / Natural</div>
+        </div>
+        <!-- Card 2 -->
+        <div class="why-card glass-card">
+          <div class="why-card-icon">🏭</div>
+          <div class="why-card-title" data-key="wc_hygienic">स्वच्छ प्रक्रिया / Hygienic</div>
+        </div>
+        <!-- Card 3 -->
+        <div class="why-card glass-card">
+          <div class="why-card-icon">📦</div>
+          <div class="why-card-title" data-key="wc_fresh">ताजे पॅकिंग / Fresh Packaging</div>
+        </div>
+        <!-- Card 4 -->
+        <div class="why-card glass-card">
+          <div class="why-card-icon">🏘️</div>
+          <div class="why-card-title" data-key="wc_village">गावकऱ्यांचा विश्वास / Village Trusted</div>
+        </div>
+        <!-- Card 5 -->
+        <div class="why-card glass-card">
+          <div class="why-card-icon">🚫</div>
+          <div class="why-card-title" data-key="wc_chemical">रासायनिक मुक्त / Chemical Free</div>
+        </div>
+        <!-- Card 6 -->
+        <div class="why-card glass-card">
+          <div class="why-card-icon">🥗</div>
+          <div class="why-card-title" data-key="wc_nutrition">पोषणयुक्त / Rich Nutrition</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. CONTACT SECTION -->
+  <section class="section-padding contact-section" id="contact">
+    <div class="container fade-in">
+      <h2 data-key="contact_heading">संपर्क करा</h2>
+      
+      <div class="contact-grid">
+        <!-- Phone Card -->
+        <div class="contact-card">
+          <div class="contact-card-title"><span data-key="contact_phone">📞 फोन:</span></div>
+          <div class="contact-val" style="display: flex; flex-direction: column; gap: 8px; font-weight: 600;">
+            <a href="tel:+919850770544" style="color: var(--color-brown-primary);" data-key="contact_phone_val1">+91 98507 70544</a>
+            <a href="tel:+917796007794" style="color: var(--color-brown-primary);" data-key="contact_phone_val2">+91 77960 07794</a>
+          </div>
+        </div>
+
+        <!-- WhatsApp Card -->
+        <div class="contact-card">
+          <div class="contact-card-title">💬 WhatsApp</div>
+          <div style="height: 6px;"></div>
+          <a href="https://wa.me/919850770544?text=मला%20प्रगती%20फूड्स%20च्या%20उत्पादनांविषयी%20माहिती%20हवी%20आहे." target="_blank" class="btn btn-whatsapp" style="width: 100%;">
+            <span data-key="contact_whatsapp">WhatsApp वर संपर्क करा</span>
+          </a>
+        </div>
+
+        <!-- Address Card -->
+        <div class="contact-card">
+          <div class="contact-card-title"><span data-key="contact_address">📍 पत्ता:</span></div>
+          <div class="contact-val" style="font-size: 17px; font-weight: 500;" data-key="contact_address_val">
+            लोणखेदा, कृष्णा नगर, शहादा बायपास रोड, महाराष्ट्र
+          </div>
+        </div>
+      </div>
+
+      <div style="height: 30px;"></div>
+
+      <!-- Google Maps Mock -->
+      <div class="contact-grid" style="margin-top: 0;">
+        <div class="map-mockup-container">
+          <div class="map-river"></div>
+          <div class="map-road-1"></div>
+          <div class="map-road-2"></div>
+          <div class="map-pin">📍</div>
+          <div class="map-label">Pragati Foods</div>
+          
+          <a href="https://maps.google.com/?q=Krishna+Nagar,Lonkheda,Shahada,Maharashtra" target="_blank" class="map-overlay-btn">
+            <div class="map-btn-content">
+              <span>🗺️</span> <span data-key="contact_map_btn">नकाशा पहा</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div style="height: 30px;"></div>
+
+      <!-- QR Scanner Note -->
+      <div class="contact-grid" style="margin-top: 0;">
+        <div class="qr-note-card">
+          <span>📱</span>
+          <span data-key="contact_qr_note">QR कोड स्कॅन करा आणि थेट माहिती मिळवा</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 10. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">🌾 Pragati Foods</div>
+      <p class="footer-tagline" data-key="footer_tagline">शुद्धता, गुणवत्ता आणि आरोग्याचा विश्वास</p>
+      
+      <div class="footer-nav">
+        <a href="#home" class="footer-nav-link" data-key="nav_home">मुख्यपृष्ठ</a>
+        <a href="#about" class="footer-nav-link" data-key="nav_about">आमच्याबद्दल</a>
+        <a href="#products" class="footer-nav-link" data-key="nav_products">उत्पादने</a>
+        <a href="#machinery" class="footer-nav-link" data-key="nav_machine">यंत्र सेवा</a>
+        <a href="#contact" class="footer-nav-link" data-key="nav_contact">संपर्क</a>
+      </div>
+
+      <div class="footer-socials">
+        <a href="#" class="social-icon">📞</a>
+        <a href="#" class="social-icon">💬</a>
+        <a href="#" class="social-icon">📍</a>
+      </div>
+
+      <p class="footer-rights" data-key="footer_rights">© २०२४ प्रगती फूड्स. सर्व हक्क राखीव.</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING INTERACTIVE ACTIONS -->
+  <!-- WhatsApp pulsing floating button -->
+  <a href="https://wa.me/919850770544?text=मला%20प्रगती%20फूड्स%20च्या%20उत्पादनांविषयी%20माहिती%20हवी%20आहे." target="_blank" class="whatsapp-floating" aria-label="Contact on WhatsApp">
+    💬
+  </a>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Scroll back to top">
+    ▲
+  </button>
+
+  <!-- ----------------------------------------- */
+  /* JAVASCRIPT: TRANSLATIONS & INTERACTIVITY */
+  /* ----------------------------------------- -->
+  <script>
+    // TRANSLATIONS DICTIONARIES
+    const translations = {
+      mr: {
+        hero_badge: "★ प्रीमियम ग्रामीण ब्रँड ★",
+        hero_tagline: "शुद्धता, गुणवत्ता आणि आरोग्याचा विश्वास",
+        hero_subtagline: "थेट शेतातून • आरोग्याचा पर्याय",
+        hero_cta: "उत्पादने पहा →",
+        scroll_down: "▼ खाली स्क्रोल करा",
+        
+        lang_heading: "आपली भाषा निवडा / Choose Your Language",
+        
+        about_heading: "प्रगती फूड्स बद्दल",
+        about_text: "प्रगती फूड्स हा एक विश्वासू स्थानिक पिठाचा ब्रँड आहे, जो तुमच्या कुटुंबासाठी शुद्ध, स्वच्छ आणि शेतातून थेट आणलेले धान्याचे पदार्थ देण्यास कटिबद्ध आहे. आमचा असा विश्वास आहे की प्रत्येक जेवण पौष्टिक आणि प्रत्येक घटक प्रामाणिक असावा.",
+        about_badge_natural: "100% नैसर्गिक",
+        about_badge_hygienic: "स्वच्छ प्रक्रिया",
+        about_badge_trusted: "कुटुंब विश्वासू",
+        
+        products_heading: "आमची उत्पादने",
+        products_subheading: "तपशील पाहण्यासाठी कार्डवरील 'अधिक माहिती +' वर टॅप करा",
+        swipe_tip: "👈 डावीकडे किंवा उजवीकडे स्वाइप करा",
+        more_info: "अधिक माहिती +",
+        less_info: "कमी माहिती -",
+        
+        label_benefits: "✅ फायदे:",
+        label_uses: "🍽️ वापर:",
+        label_nutrition: "🥗 पोषण मूल्य:",
+        label_shelflife: "📦 टिकण्याचा कालावधी:",
+        
+        p1_name: "बाजरी पीठ (Bajri Flour) 🌾",
+        p1_desc: "हिवाळ्यात उबदार, पचायला हलके, ऊर्जादायी",
+        p1_benefit1: "शरीराला ऊर्जा देते",
+        p1_benefit2: "फायबरयुक्त आणि पचनास सोपे",
+        p1_benefit3: "हाडे मजबूत करते",
+        p1_benefit4: "वजन नियंत्रणात मदत",
+        p1_benefit5: "हिवाळ्यात शरीरासाठी उपयुक्त",
+        p1_use1: "पारंपरिक बाजरीची भाकरी",
+        p1_use2: "थालीपीठ आणि धिरडे",
+        p1_use3: "पौष्टिक बाजरीचे लाडू",
+        p1_nutr1: "फायबर आणि प्रथिने",
+        p1_nutr2: "लोह (आयर्न) आणि कॅल्शियम",
+        p1_shelflife: "4 महिने",
+        p1_table_name: "बाजरी पीठ",
+        
+        p2_name: "ज्वारी पीठ (Juwar Flour) 🌾",
+        p2_desc: "ग्लुटेन फ्री, मधुमेहींसाठी उत्तम",
+        p2_benefit1: "100% ग्लुटेन फ्री",
+        p2_benefit2: "मधुमेह नियंत्रणात उपयुक्त",
+        p2_benefit3: "हृदय आरोग्यासाठी उत्तम",
+        p2_benefit4: "वजन कमी करण्यास फायदेशीर",
+        p2_benefit5: "पचनास अत्यंत हलके",
+        p2_use1: "मऊ ज्वारीची भाकरी",
+        p2_use2: "ज्वारीचा डोसा आणि धिरडे",
+        p2_use3: "पौष्टिक ज्वारीचा उपमा",
+        p2_nutr1: "प्रथिने आणि फायबर",
+        p2_nutr2: "व्हिटॅमिन B आणि अँटीऑक्सिडंट्स",
+        p2_shelflife: "3-4 महिने",
+        p2_table_name: "ज्वारी पीठ",
+        
+        p3_name: "मक्याचे पीठ (Maize Flour) 🌽",
+        p3_desc: "मुलांसाठी पौष्टिक, ऊर्जादायी",
+        p3_benefit1: "भरपूर ऊर्जा देते",
+        p3_benefit2: "डोळ्यांच्या आरोग्यासाठी चांगले",
+        p3_benefit3: "पचनक्रिया सुधारते",
+        p3_benefit4: "मुलांच्या वाढीसाठी उत्तम",
+        p3_benefit5: "निरोगी वजनासाठी फायदेशीर",
+        p3_use1: "मक्क्याची रोटी (मोहरीच्या भाजीसोबत)",
+        p3_use2: "घरगुती कुरकुरीत नाचोज व स्नॅक्स",
+        p3_use3: "स्वादिष्ट मक्याचे पराठे",
+        p3_nutr1: "कार्बोहायड्रेट्स आणि ऊर्जा",
+        p3_nutr2: "व्हिटॅमिन A आणि फायबर",
+        p3_shelflife: "3 महिने",
+        p3_table_name: "मक्याचे पीठ",
+        
+        p4_name: "गव्हाचे पीठ (Wheat Atta) 🫓",
+        p4_desc: "रोजच्या स्वयंपाकासाठी शुद्ध गव्हाचे पीठ",
+        p4_benefit1: "रोजच्या आहारासाठी सर्वोत्तम",
+        p4_benefit2: "तात्काळ ऊर्जा प्रदान करते",
+        p4_benefit3: "पचनक्रिया मजबूत करते",
+        p4_benefit4: "स्नायू बळकट करण्यास मदत",
+        p4_benefit5: "पोषक तत्वांनी समृद्ध",
+        p4_use1: "मऊ आणि फुगलेली पोळी (चपाती)",
+        p4_use2: "स्वादिष्ट पराठे आणि पुरी",
+        p4_use3: "घरगुती ब्रेड आणि नान",
+        p4_nutr1: "प्रथिने आणि फायबर",
+        p4_nutr2: "लोह (आयर्न) आणि विटामिन्स",
+        p4_shelflife: "4 महिने",
+        p4_table_name: "गव्हाचे पीठ",
+        
+        p5_name: "खमण पीठ (Khaman Flour) 🟡",
+        p5_desc: "झटपट खमण-ढोकळा, प्रथिनेयुक्त",
+        p5_benefit1: "भरपूर प्रथिने (प्रोटीन)",
+        p5_benefit2: "पचायला अत्यंत हलके",
+        p5_benefit3: "स्नायूंच्या वाढीसाठी पोषक",
+        p5_benefit4: "झटपट आणि चविष्ट पर्याय",
+        p5_benefit5: "निरोगी पचन राखते",
+        p5_use1: "मऊ आणि जाळीदार खमण ढोकळा",
+        p5_use2: "खमण भजी किंवा वडे",
+        p5_use3: "खमण चिल्ला किंवा धिरडे",
+        p5_nutr1: "प्रथिने (प्रोटीन)",
+        p5_nutr2: "फायबर आणि आवश्यक खनिजे",
+        p5_shelflife: "3 महिने",
+        p5_table_name: "खमण पीठ",
+        
+        benefits_heading: "फायदे आणि उपयोग",
+        benefits_subheading: "आमच्या पिठाचे आरोग्यासाठी विविध फायदे",
+        b1_title: "ऊर्जा",
+        b1_desc: "शरीराला दिवसभर कार्यक्षम ठेवण्यासाठी भरपूर ऊर्जा मिळते.",
+        b2_title: "हृदय आरोग्य",
+        b2_desc: "फायबर आणि अँटीऑक्सिडंट्समुळे हृदय निरोगी राहते.",
+        b3_title: "हाडे मजबूत",
+        b3_desc: "कॅल्शियम आणि मिनरल्स हाडे बळकट करण्यास मदत करतात.",
+        b4_title: "मुलांसाठी",
+        b4_desc: "वाढत्या मुलांच्या शरीराला आवश्यक ती सर्व पोषणमूल्ये मिळतात.",
+        b5_title: "वजन नियंत्रण",
+        b5_desc: "फायबरमुळे पोट जास्त वेळ भरलेले राहते व वजन नियंत्रणात राहते.",
+        b6_title: "१००% नैसर्गिक",
+        b6_desc: "कोणतीही रसायने किंवा भेसळ नसलेले थेट निसर्गाकडून आलेले पीठ.",
+        
+        storage_heading: "साठवण व टिकण्याचा कालावधी",
+        storage_badge: "दीर्घकाळ टिकणाऱ्या गुणवत्तेसाठी ताजे पॅकिंग",
+        storage_tip_title: "सुरक्षित साठवणुकीसाठी काही खास टिप्स:",
+        st_cool_dry: "थंड व कोरड्या ठिकाणी ठेवा",
+        st_sunlight: "थेट सूर्यप्रकाशापासून दूर ठेवा",
+        st_airtight: "पॅक उघडल्यानंतर हवाबंद डब्यात ठेवा",
+        st_moisture: "ओलावा व पाण्यापासून दूर ठेवा",
+        col_product: "उत्पादन",
+        col_duration: "टिकण्याचा कालावधी",
+        
+        machine_heading: "धान्य स्वच्छता यंत्र सेवा",
+        machine_subheading: "आधुनिक यंत्राने शुद्ध, स्वच्छ धान्य",
+        step1_title: "पायरी १",
+        step1_name: "🌾 कच्चे धान्य",
+        step1_desc: "थेट शेतातून आलेले धान्य",
+        step2_title: "पायरी २",
+        step2_name: "⚙️ यंत्राने स्वच्छता",
+        step2_desc: "आधुनिक मशीनद्वारे स्वच्छता",
+        step3_title: "पायरी ३",
+        step3_name: "✨ शुद्ध धान्य",
+        step3_desc: "दळण्यासाठी तयार स्वच्छ धान्य",
+        feat_dust: "🧹 धूळ काढणे",
+        feat_process: "🔬 आधुनिक प्रक्रिया",
+        feat_quality: "💎 उत्तम दर्जा",
+        feat_flour: "🛡️ स्वच्छ पीठ",
+        
+        why_heading: "आम्हाला का निवडावे?",
+        why_subheading: "गावकऱ्यांचा विश्वास आणि उत्कृष्ट गुणवत्ता",
+        wc_natural_full: "✅ १००% नैसर्गिक",
+        wc_hygienic: "🏭 स्वच्छ प्रक्रिया",
+        wc_fresh: "📦 ताजे पॅकिंग",
+        wc_village: "🏘️ गावकऱ्यांचा विश्वास",
+        wc_chemical: "🚫 रासायनिक मुक्त",
+        wc_nutrition: "🥗 पोषणयुक्त",
+        
+        contact_heading: "संपर्क करा",
+        contact_phone: "📞 फोन:",
+        contact_phone_val1: "+९१ ९८५०७ ७०५४४",
+        contact_phone_val2: "+९१ ७७९६० ०७७९४",
+        contact_whatsapp: "💬 WhatsApp वर संपर्क करा",
+        contact_address: "📍 पत्ता:",
+        contact_address_val: "लोणखेदा, कृष्णा नगर, शहादा बायपास रोड, महाराष्ट्र",
+        contact_map_btn: "नकाशा पहा",
+        contact_qr_note: "📱 QR कोड स्कॅन करा आणि थेट माहिती मिळवा",
+        
+        footer_tagline: "शुद्धता, गुणवत्ता आणि आरोग्याचा विश्वास",
+        nav_home: "मुख्यपृष्ठ",
+        nav_about: "आमच्याबद्दल",
+        nav_products: "उत्पादने",
+        nav_machine: "यंत्र सेवा",
+        nav_contact: "संपर्क",
+        footer_rights: "© २०२४ प्रगती फूड्स. सर्व हक्क राखीव."
+      },
+      hi: {
+        hero_badge: "★ प्रीमियम ग्रामीण ब्रांड ★",
+        hero_tagline: "शुद्धता, गुणवत्ता और स्वास्थ्य का विश्वास",
+        hero_subtagline: "सीधे खेत से • स्वास्थ्य का विकल्प",
+        hero_cta: "उत्पाद देखें →",
+        scroll_down: "▼ नीचे स्क्रॉल करें",
+        
+        lang_heading: "अपनी भाषा चुनें / Choose Your Language",
+        
+        about_heading: "प्रगति फूड्स के बारे में",
+        about_text: "प्रगति फूड्स एक विश्वसनीय स्थानीय आटा ब्रांड है, जो आपके परिवार के लिए शुद्ध, स्वच्छ और सीधे खेतों से लाए गए अनाज के उत्पाद प्रदान करने के लिए प्रतिबद्ध है। हमारा मानना है कि हर भोजन पौष्टिक और हर सामग्री ईमानदार होनी चाहिए।",
+        about_badge_natural: "100% प्राकृतिक",
+        about_badge_hygienic: "स्वच्छ प्रसंस्करण",
+        about_badge_trusted: "परिवार का भरोसा",
+        
+        products_heading: "हमारे उत्पाद",
+        products_subheading: "विवरण देखने के लिए कार्ड पर 'अधिक जानकारी +' पर टैप करें",
+        swipe_tip: "👈 बाईं या दाईं ओर स्वाइप करें",
+        more_info: "अधिक जानकारी +",
+        less_info: "कम जानकारी -",
+        
+        label_benefits: "✅ लाभ:",
+        label_uses: "🍽️ उपयोग:",
+        label_nutrition: "🥗 पोषण:",
+        label_shelflife: "📦 शेल्फ लाइफ:",
+        
+        p1_name: "बाजरा आटा (Bajri Flour) 🌾",
+        p1_desc: "सर्दियों में गर्म, पचाने में आसान, ऊर्जावान",
+        p1_benefit1: "शरीर को ऊर्जा देता है",
+        p1_benefit2: "फाइबर से भरपूर और सुपाच्य",
+        p1_benefit3: "हड्डियाँ मजबूत बनाता है",
+        p1_benefit4: "वजन को नियंत्रित रखने में सहायक",
+        p1_benefit5: "सर्दियों में शरीर के लिए अत्यंत उपयोगी",
+        p1_use1: "पारंपरिक बाजरे की रोटी (भाकरी)",
+        p1_use2: "थालीपीठ और चीला",
+        p1_use3: "पौष्टिक बाजरे के लड्डू",
+        p1_nutr1: "फाइबर और प्रोटीन",
+        p1_nutr2: "आयरन और कैल्शियम",
+        p1_shelflife: "4 महीने",
+        p1_table_name: "बाजरा आटा",
+        
+        p2_name: "ज्वार आटा (Juwar Flour) 🌾",
+        p2_desc: "ग्लूटेन फ्री, मधुमेह रोगियों के लिए सर्वोत्तम",
+        p2_benefit1: "100% ग्लूटेन फ्री",
+        p2_benefit2: "मधुमेह नियंत्रण में सहायक",
+        p2_benefit3: "हृदय स्वास्थ्य के लिए बेहतरीन",
+        p2_benefit4: "वजन घटाने में मददगार",
+        p2_benefit5: "पचने में बेहद हल्का",
+        p2_use1: "नरम ज्वार की रोटी (भाकरी)",
+        p2_use2: "ज्वार डोसा और चीला",
+        p2_use3: "पौष्टिक ज्वार का उपमा",
+        p2_nutr1: "प्रोटीन और फाइबर",
+        p2_nutr2: "विटामिन B और एंटीऑक्सीडेंट",
+        p2_shelflife: "3-4 महीने",
+        p2_table_name: "ज्वार आटा",
+        
+        p3_name: "मक्का आटा (Maize Flour) 🌽",
+        p3_desc: "बच्चों के लिए पौष्टिक, ऊर्जावान",
+        p3_benefit1: "प्रचुर ऊर्जा प्रदान करता है",
+        p3_benefit2: "आँखों की रोशनी के लिए उत्तम",
+        p3_benefit3: "पाचन क्रिया को दुरुस्त करता है",
+        p3_benefit4: "बच्चों के शारीरिक विकास के लिए अच्छा",
+        p3_benefit5: "स्वस्थ वजन बनाए रखने में सहायक",
+        p3_use1: "मक्के की रोटी (सरसों के साग के साथ)",
+        p3_use2: "घर के बने कुरकुरे नाचोज़ और स्नैक्स",
+        p3_use3: "स्वादिष्ट मक्के के पराठे",
+        p3_nutr1: "कार्बोहाइड्रेट और ऊर्जा",
+        p3_nutr2: "विटामिन A और फाइबर",
+        p3_shelflife: "3 महीने",
+        p3_table_name: "मक्का आटा",
+        
+        p4_name: "गेहूं का आटा (Wheat Atta) 🫓",
+        p4_desc: "दैनिक खाना पकाने के लिए शुद्ध गेहूं का आटा",
+        p4_benefit1: "दैनिक आहार के लिए सर्वोत्तम",
+        p4_benefit2: "तुरंत ऊर्जा प्रदान करता है",
+        p4_benefit3: "पाचन शक्ति को बढ़ाता है",
+        p4_benefit4: "मांसपेशियों को मजबूत बनाता है",
+        p4_benefit5: "पोषक तत्वों से भरपूर",
+        p4_use1: "नरम और फूली हुई रोटियां (चपाती)",
+        p4_use2: "स्वादिष्ट पराठे और पूरियां",
+        p4_use3: "घर की बनी ब्रेड और नान",
+        p4_nutr1: "प्रोटीन और फाइबर",
+        p4_nutr2: "आयरन और विटामिन्स",
+        p4_shelflife: "4 महीने",
+        p4_table_name: "गेहूं का आटा",
+        
+        p5_name: "खमण आटा (Khaman Flour) 🟡",
+        p5_desc: "त्वरित खमन-ढोकला, प्रोटीन से भरपूर",
+        p5_benefit1: "प्रोटीन का बेहतरीन स्रोत",
+        p5_benefit2: "पचने में बेहद आसान",
+        p5_benefit3: "मांसपेशियों के स्वास्थ्य के लिए अच्छा",
+        p5_benefit4: "झटपट तैयार होने वाला स्वादिष्ट भोजन",
+        p5_benefit5: "स्वस्थ पाचन बनाए रखता है",
+        p5_use1: "नरम और स्पंजी खमन ढोकला",
+        p5_use2: "खमण भजिया या वड़े",
+        p5_use3: "खमण चीला",
+        p5_nutr1: "प्रोटीन",
+        p5_nutr2: "फाइबर और आवश्यक खनिज",
+        p5_shelflife: "3 महीने",
+        p5_table_name: "खमण आटा",
+        
+        benefits_heading: "लाभ और उपयोग",
+        benefits_subheading: "हमारे आटे के स्वास्थ्य के लिए विभिन्न लाभ",
+        b1_title: "ऊर्जा",
+        b1_desc: "शरीर को दिनभर ऊर्जावान और कार्यक्षम बनाए रखता है।",
+        b2_title: "हृदय स्वास्थ्य",
+        b2_desc: "फाइबर और एंटीऑक्सीडेंट से भरपूर, हृदय को स्वस्थ रखता है।",
+        b3_title: "मजबूत हड्डियाँ",
+        b3_desc: "कैल्शियम और मिनरल्स हड्डियों को मजबूती प्रदान करते हैं।",
+        b4_title: "बच्चों के अनुकूल",
+        b4_desc: "बढ़ते बच्चों के शरीर को आवश्यक पोषण प्रदान करता है।",
+        b5_title: "वजन नियंत्रण",
+        b5_desc: "फाइबर से पेट लंबे समय तक भरा रहता है और वजन संतुलित रहता है।",
+        b6_title: "100% प्राकृतिक",
+        b6_desc: "बिना किसी रसायन या मिलावट के सीधे प्रकृति से प्राप्त शुद्ध आटा।",
+        
+        storage_heading: "भंडारण और शेल्फ लाइफ",
+        storage_badge: "लंबे समय तक चलने वाली गुणवत्ता के लिए ताजा पैकिंग",
+        storage_tip_title: "सुरक्षित भंडारण के लिए विशेष टिप्स:",
+        st_cool_dry: "ठंडी और सूखी जगह पर रखें",
+        st_sunlight: "सीधी धूप से दूर रखें",
+        st_airtight: "पैकेट खोलने के बाद एयरटाइट कंटेनर में रखें",
+        st_moisture: "नमी और पानी से दूर रखें",
+        col_product: "उत्पाद",
+        col_duration: "शेल्फ लाइफ",
+        
+        machine_heading: "अनाज सफाई मशीन सेवा",
+        machine_subheading: "आधुनिक मशीन द्वारा शुद्ध और साफ अनाज",
+        step1_title: "चरण १",
+        step1_name: "🌾 कच्चा अनाज",
+        step1_desc: "सीधे खेत से लाया गया अनाज",
+        step2_title: "चरण २",
+        step2_name: "⚙️ मशीन द्वारा सफाई",
+        step2_desc: "आधुनिक मशीन द्वारा स्वच्छ किया गया",
+        step3_title: "चरण ३",
+        step3_name: "✨ शुद्ध साफ अनाज",
+        step3_desc: "पिसने के लिए तैयार स्वच्छ अनाज",
+        feat_dust: "🧹 धूल हटाना",
+        feat_process: "🔬 आधुनिक प्रसंस्करण",
+        feat_quality: "💎 उत्कृष्ट गुणवत्ता",
+        feat_flour: "🛡️ स्वच्छ आटा",
+        
+        why_heading: "हमें क्यों चुनें?",
+        why_subheading: "ग्रामीणों का विश्वास और उत्कृष्ट गुणवत्ता",
+        wc_natural_full: "✅ 100% प्राकृतिक",
+        wc_hygienic: "🏭 स्वच्छ प्रसंस्करण",
+        wc_fresh: "📦 ताजा पैकिंग",
+        wc_village: "🏘️ ग्रामीणों का विश्वास",
+        wc_chemical: "🚫 रसायन मुक्त",
+        wc_nutrition: "🥗 पोषण युक्त",
+        
+        contact_heading: "संपर्क करें",
+        contact_phone: "📞 फोन:",
+        contact_phone_val1: "+९१ ९८५०७ ७०५४४",
+        contact_phone_val2: "+९१ ७७९६० ०७७९४",
+        contact_whatsapp: "💬 WhatsApp पर संपर्क करें",
+        contact_address: "📍 पता:",
+        contact_address_val: "लोणखेदा, कृष्णा नगर, शहादा बायपास रोड, महाराष्ट्र",
+        contact_map_btn: "नक्शा देखें",
+        contact_qr_note: "📱 QR कोड स्कैन करें और सीधी जानकारी प्राप्त करें",
+        
+        footer_tagline: "शुद्धता, गुणवत्ता और स्वास्थ्य का विश्वास",
+        nav_home: "मुख्यपृष्ठ",
+        nav_about: "हमारे बारे में",
+        nav_products: "उत्पाद",
+        nav_machine: "मशीन सेवा",
+        nav_contact: "संपर्क",
+        footer_rights: "© २०२४ प्रगति फूड्स. सर्वाधिकार सुरक्षित।"
+      },
+      en: {
+        hero_badge: "★ Premium Rural Brand ★",
+        hero_tagline: "Trust of Purity, Quality and Health",
+        hero_subtagline: "Farm Fresh • Healthy Choice",
+        hero_cta: "See Products →",
+        scroll_down: "▼ Scroll Down",
+        
+        lang_heading: "Choose Your Language",
+        
+        about_heading: "About Pragati Foods",
+        about_text: "Pragati Foods is a trusted local flour brand dedicated to bringing pure, hygienically processed, farm-fresh grain products to your family's table. We believe every meal should be nourishing, every ingredient honest.",
+        about_badge_natural: "100% Natural",
+        about_badge_hygienic: "Hygienic Process",
+        about_badge_trusted: "Family Trusted",
+        
+        products_heading: "Our Products",
+        products_subheading: "Tap 'More Info +' on any card to view detailed specifications",
+        swipe_tip: "👈 Swipe left or right to browse",
+        more_info: "More Info +",
+        less_info: "Less Info -",
+        
+        label_benefits: "✅ Benefits:",
+        label_uses: "🍽️ Uses:",
+        label_nutrition: "🥗 Nutrition:",
+        label_shelflife: "📦 Shelf Life:",
+        
+        p1_name: "Bajri Flour (Pearl Millet) 🌾",
+        p1_desc: "Warm in winters, light to digest, energy booster",
+        p1_benefit1: "Provides stamina and energy",
+        p1_benefit2: "High fiber, great for digestion",
+        p1_benefit3: "Strengthens bones",
+        p1_benefit4: "Assists in weight management",
+        p1_benefit5: "Excellent body warmer for winter",
+        p1_use1: "Traditional Bajra Bhakri (flatbread)",
+        p1_use2: "Thalipeeth and savory pancakes (Dhirde)",
+        p1_use3: "Nutritious Bajra Ladoos",
+        p1_nutr1: "Fiber and Proteins",
+        p1_nutr2: "Iron and Calcium",
+        p1_shelflife: "4 Months",
+        p1_table_name: "Bajri Flour",
+        
+        p2_name: "Juwar Flour (Sorghum) 🌾",
+        p2_desc: "Gluten-free, excellent for diabetes control",
+        p2_benefit1: "100% Gluten-free flour",
+        p2_benefit2: "Helps regulate blood sugar",
+        p2_benefit3: "Supports cardiovascular health",
+        p2_benefit4: "Aids weight loss journey",
+        p2_benefit5: "Highly digestible and light",
+        p2_use1: "Soft Jowar Bhakri (flatbread)",
+        p2_use2: "Gluten-free Jowar Dosa & Crepes",
+        p2_use3: "Healthy Jowar Upma / Porridge",
+        p2_nutr1: "Protein and Dietary Fiber",
+        p2_nutr2: "Vitamin B and Antioxidants",
+        p2_shelflife: "3-4 Months",
+        p2_table_name: "Juwar Flour",
+        
+        p3_name: "Maize Flour (Makka) 🌽",
+        p3_desc: "Nutritious and energetic, great for kids",
+        p3_benefit1: "Delivers sustained high energy",
+        p3_benefit2: "Rich in beta-carotene for eyesight",
+        p3_benefit3: "Aids bowel health and digestion",
+        p3_benefit4: "Ideal developmental food for children",
+        p3_benefit5: "Supports healthy weight gain",
+        p3_use1: "Classic Makki di Roti (flatbread)",
+        p3_use2: "Crispy homemade nachos & tacos",
+        p3_use3: "Delicious Makka Parathas",
+        p3_nutr1: "Carbohydrates and Energy",
+        p3_nutr2: "Vitamin A and Soluble Fiber",
+        p3_shelflife: "3 Months",
+        p3_table_name: "Maize Flour",
+        
+        p4_name: "Wheat Atta (Whole Wheat) 🫓",
+        p4_desc: "Pure wheat flour for your daily meals",
+        p4_benefit1: "Perfect choice for everyday meals",
+        p4_benefit2: "Provides instant complex energy",
+        p4_benefit3: "Improves overall digestion",
+        p4_benefit4: "Supports muscle growth and repair",
+        p4_benefit5: "Naturally packed with minerals",
+        p4_use1: "Soft, puffy Rotis (Chapatis)",
+        p4_use2: "Flaky Parathas and crispy Puris",
+        p4_use3: "Homemade whole-wheat breads",
+        p4_nutr1: "Protein and Dietary Fiber",
+        p4_nutr2: "Iron, Zinc, and B-Vitamins",
+        p4_shelflife: "4 Months",
+        p4_table_name: "Wheat Atta",
+        
+        p5_name: "Khaman Flour (Gram Blend) 🟡",
+        p5_desc: "Instant Khaman-Dhokla, rich in protein",
+        p5_benefit1: "Very high plant protein content",
+        p5_benefit2: "Light and easily digestible fermentation",
+        p5_benefit3: "Excellent for muscle health",
+        p5_benefit4: "Super quick and delicious snack option",
+        p5_benefit5: "Keeps gut health balanced",
+        p5_use1: "Fluffy, spongy Khaman Dhokla",
+        p5_use2: "Crispy Khaman Bhajji (fritters)",
+        p5_use3: "Protein Chilla (savory crepes)",
+        p5_nutr1: "Plant Protein",
+        p5_nutr2: "Fiber and trace minerals",
+        p5_shelflife: "3 Months",
+        p5_table_name: "Khaman Flour",
+        
+        benefits_heading: "Benefits & Uses",
+        benefits_subheading: "Various health benefits of our premium flour products",
+        b1_title: "Energy",
+        b1_desc: "Sustains stamina and keeps you active throughout the day.",
+        b2_title: "Heart Health",
+        b2_desc: "Rich in fiber and antioxidants that keep your heart healthy.",
+        b3_title: "Strong Bones",
+        b3_desc: "Packed with Calcium and Minerals for healthy bones and teeth.",
+        b4_title: "Kids Friendly",
+        b4_desc: "Supplies essential development nutrients for growing children.",
+        b5_title: "Weight Control",
+        b5_desc: "High fiber helps you stay full longer to manage body weight.",
+        b6_title: "100% Natural",
+        b6_desc: "Directly from nature, free of chemicals, pesticides, or fillers.",
+        
+        storage_heading: "Storage & Shelf Life",
+        storage_badge: "Freshly Packed for Long Lasting Quality",
+        storage_tip_title: "Tips for safe and healthy storage:",
+        st_cool_dry: "Keep in a cool & dry place",
+        st_sunlight: "Keep away from direct sunlight",
+        st_airtight: "Store in an airtight container after opening",
+        st_moisture: "Keep away from moisture & water",
+        col_product: "Product",
+        col_duration: "Shelf Life",
+        
+        machine_heading: "Grain Cleaning Machine Service",
+        machine_subheading: "Pure, clean grains processed with modern machinery",
+        step1_title: "Step 1",
+        step1_name: "🌾 Raw Grain",
+        step1_desc: "Grains arrived fresh from local farms",
+        step2_title: "Step 2",
+        step2_name: "⚙️ Machine Cleaning",
+        step2_desc: "Hygienically sorted and cleaned by machines",
+        step3_title: "Step 3",
+        step3_name: "✨ Pure Clean Grain",
+        step3_desc: "Pure grains ready for processing or milling",
+        feat_dust: "🧹 Dust Removal",
+        feat_process: "🔬 Modern Processing",
+        feat_quality: "💎 Premium Quality",
+        feat_flour: "🛡️ Hygienic Flour",
+        
+        why_heading: "Why Choose Us?",
+        why_subheading: "Village trusted values combined with premium quality standards",
+        wc_natural_full: "✅ 100% Natural",
+        wc_hygienic: "🏭 Hygienic Processing",
+        wc_fresh: "📦 Fresh Packaging",
+        wc_village: "🏘️ Village Trusted",
+        wc_chemical: "🚫 Chemical Free",
+        wc_nutrition: "🥗 Rich Nutrition",
+        
+        contact_heading: "Contact Us",
+        contact_phone: "📞 Phone:",
+        contact_phone_val1: "+91 98507 70544",
+        contact_phone_val2: "+91 77960 07794",
+        contact_whatsapp: "💬 Contact on WhatsApp",
+        contact_address: "📍 Address:",
+        contact_address_val: "Lonkheda, Krishna Nagar, Shahada Bypass Road, Maharashtra",
+        contact_map_btn: "View Map",
+        contact_qr_note: "📱 Scan QR code to access instant product information",
+        
+        footer_tagline: "Trust of Purity, Quality and Health",
+        nav_home: "Home",
+        nav_about: "About Us",
+        nav_products: "Products",
+        nav_machine: "Machine Service",
+        nav_contact: "Contact",
+        footer_rights: "© 2024 Pragati Foods. All Rights Reserved."
+      }
+    };
+
+    // ACTIVE LANGUAGE STATE
+    let currentLang = 'mr';
+
+    function switchLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      
+      // Update data-key translated items
+      const translatableElements = document.querySelectorAll('[data-key]');
+      translatableElements.forEach(elem => {
+        const key = elem.getAttribute('data-key');
+        if (translations[lang] && translations[lang][key]) {
+          // If it's the toggle button text, make sure we respect whether card is expanded or not
+          if (key === 'more_info' || key === 'less_info') {
+            const card = elem.closest('.product-card');
+            if (card && card.classList.contains('expanded')) {
+              elem.textContent = translations[lang]['less_info'];
+              return;
+            } else {
+              elem.textContent = translations[lang]['more_info'];
+              return;
+            }
+          }
+          
+          elem.textContent = translations[lang][key];
+        }
+      });
+
+      // Update sticky active states
+      document.querySelectorAll('.lang-btn-sticky').forEach((btn, idx) => {
+        const langs = ['mr', 'hi', 'en'];
+        if (langs[idx] === lang) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+
+      // Update large section active states
+      document.querySelectorAll('.lang-btn-large').forEach((btn, idx) => {
+        const langs = ['mr', 'hi', 'en'];
+        if (langs[idx] === lang) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+
+      // Save language choice to localStorage
+      localStorage.setItem('pragati_lang', lang);
+    }
+
+    // -----------------------------------------
+    // CARD COLLAPSE/EXPAND SYSTEM
+    // -----------------------------------------
+    function toggleCard(button) {
+      const card = button.closest('.product-card');
+      const details = card.querySelector('.product-details');
+      const btnTextSpan = button.querySelector('.btn-text');
+
+      if (card.classList.contains('expanded')) {
+        // Collapse
+        details.style.maxHeight = '0';
+        details.style.opacity = '0';
+        card.classList.remove('expanded');
+        btnTextSpan.textContent = translations[currentLang]['more_info'];
+      } else {
+        // Expand
+        card.classList.add('expanded');
+        // Let transition handle height. We set height to scrollHeight.
+        details.style.maxHeight = details.scrollHeight + 'px';
+        details.style.opacity = '1';
+        btnTextSpan.textContent = translations[currentLang]['less_info'];
+      }
+    }
+
+    // -----------------------------------------
+    // WHEAT PARTICLE SYSTEM (HERO)
+    // -----------------------------------------
+    function createHeroParticles() {
+      const container = document.getElementById('particlesContainer');
+      if (!container) return;
+      const count = 18; // total particles
+
+      for (let i = 0; i < count; i++) {
+        const particle = document.createElement('div');
+        particle.classList.add('particle');
+        
+        // Randomize sizes (between 6px and 16px)
+        const size = Math.floor(Math.random() * 10) + 6;
+        particle.style.width = size + 'px';
+        particle.style.height = size + 'px';
+
+        // Randomize start coordinates (horizontal percentage)
+        particle.style.left = Math.random() * 100 + '%';
+        
+        // Randomize drift amount (translateX shift in keyframe)
+        const drift = (Math.random() * 200 - 100) + 'px';
+        particle.style.setProperty('--drift', drift);
+
+        // Randomize animation delays and speed
+        const duration = Math.random() * 8 + 6; // 6s to 14s
+        const delay = Math.random() * 8; // up to 8s start delay
+        particle.style.animationDuration = duration + 's';
+        particle.style.animationDelay = delay + 's';
+
+        // Choose random organic colors (wheat beige, yellow, soft gold)
+        const colors = ['#f5e6c8', '#f9d94e', '#e0c068', '#fdfbf7'];
+        particle.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+
+        container.appendChild(particle);
+      }
+    }
+
+    // -----------------------------------------
+    // SWIPE CAROUSEL LOGIC FOR MOBILE
+    // -----------------------------------------
+    const carousel = document.getElementById('productsCarousel');
+    const dots = document.querySelectorAll('#carouselIndicators .indicator-dot');
+
+    if (carousel) {
+      carousel.addEventListener('scroll', () => {
+        // Find which card is currently in view
+        const width = carousel.offsetWidth;
+        const scrollLeft = carousel.scrollLeft;
+        
+        // Add safety check to make sure it doesn't divide by zero
+        if (width > 0) {
+          const index = Math.round(scrollLeft / (width * 0.85)); // 0.85 is card width ratio
+          const clampedIndex = Math.max(0, Math.min(index, dots.length - 1));
+          
+          dots.forEach((dot, idx) => {
+            if (idx === clampedIndex) {
+              dot.classList.add('active');
+            } else {
+              dot.classList.remove('active');
+            }
+          });
+        }
+      });
+    }
+
+    function scrollCarouselTo(index) {
+      if (!carousel) return;
+      const width = carousel.offsetWidth;
+      // Scroll to index
+      carousel.scrollTo({
+        left: index * (width * 0.85),
+        behavior: 'smooth'
+      });
+    }
+
+    // -----------------------------------------
+    // FLOATING BUTTONS LOGIC
+    // -----------------------------------------
+    const backToTopBtn = document.getElementById('backToTop');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        backToTopBtn.classList.add('visible');
+      } else {
+        backToTopBtn.classList.remove('visible');
+      }
+    });
+
+    function scrollToTop() {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    }
+
+    // -----------------------------------------
+    // INTERSECTION OBSERVER FOR FADE-IN ANIMATION
+    // -----------------------------------------
+    const observerOptions = {
+      root: null,
+      threshold: 0.12,
+      rootMargin: "0px"
+    };
+
+    const fadeObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          // Unobserve once shown
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    // -----------------------------------------
+    // INITIALIZATION ON LOAD
+    // -----------------------------------------
+    window.addEventListener('DOMContentLoaded', () => {
+      // 1. Particle creation
+      createHeroParticles();
+      
+      // 2. Set observer to fade-in items
+      const fadeElements = document.querySelectorAll('.fade-in');
+      fadeElements.forEach(el => fadeObserver.observe(el));
+
+      // 3. Check for stored language choice or default
+      const savedLang = localStorage.getItem('pragati_lang');
+      if (savedLang && (savedLang === 'mr' || savedLang === 'hi' || savedLang === 'en')) {
+        switchLanguage(savedLang);
+      } else {
+        switchLanguage('mr'); // default Marathi
+      }
+    });
+  </script>
+</body>
+</html>

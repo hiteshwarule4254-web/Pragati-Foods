@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-midnight: #102A20;
+  --color-forest: #173F2B;
+  --color-forest-deep: #102A20;
+  --color-agri: #697451;
+  --color-olive: #697451;
+  --color-wheat: #C89B4B;
+  --color-wheat-light: #E2BE78;
+  --color-wheat-soft: #F3E5BE;
+  --color-ivory: #FAF7EF;
+  --color-ivory-muted: #F2EBDD;
+  --color-cream: #F2EBDD;
+  --color-terracotta: #A74D32;
+  --color-earth: #59402D;
+  --color-charcoal: #242621;
+  --color-ink-muted: #59554C;
+
+  --font-serif: var(--font-fraunces), var(--font-noto-serif-devanagari), Georgia, serif;
+  --font-sans: var(--font-jakarta), var(--font-noto-sans-devanagari), system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAF7EF;
+  color: #242621;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-serif);
+}
+
+.hero-fluid-title {
+  font-size: clamp(2.5rem, 6.2vw, 5.75rem);
+  line-height: 1.03;
+  letter-spacing: -0.025em;
+}
+
+.editorial-section-title {
+  font-size: clamp(1.95rem, 3.8vw, 3.35rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+/* Improved Devanagari spacing & readability */
+:lang(mr),
+:lang(hi) {
+  line-height: 1.65;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle natural scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F2EBDD;
+}
+::-webkit-scrollbar-thumb {
+  background: #59402D55;
+  border-radius: 999px;
+}

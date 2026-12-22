@@ -1,0 +1,50 @@
+{
+  "name": "maharashtra-atta-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stage 1 local-first Indian atta and grain food e-commerce storefront and protected admin dashboard for Maharashtra.",
+  "scripts": {
+    "dev": "node scripts/dev-multi-portal.mjs",
+    "dev:single": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "tsx --test src/tests/*.test.ts",
+    "test:e2e": "playwright test",
+    "test": "npm run test:unit && npm run typecheck"
+  },
+  "dependencies": {
+    "@pdf-lib/fontkit": "^1.1.1",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@supabase/ssr": "0.12.7",
+    "@supabase/supabase-js": "2.120.1",
+    "@vercel/functions": "4.0.6",
+    "gsap": "^3.15.1",
+    "lucide-react": "1.94.0",
+    "motion": "15.0.3",
+    "next": "16.5.3",
+    "pdf-lib": "^1.17.1",
+    "razorpay": "^2.9.9",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "recharts": "^3.11.3",
+    "resend": "^6.50.0",
+    "three": "0.188.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "^24.0.0",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.16",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

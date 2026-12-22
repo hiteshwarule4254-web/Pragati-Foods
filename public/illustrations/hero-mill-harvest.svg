@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none" role="img" aria-label="Indian wheat harvest, stone mill and fresh rotis illustration">
+  <rect width="800" height="540" rx="28" fill="#F2EBDC"/>
+  <circle cx="620" cy="120" r="64" fill="#D9A441" fill-opacity="0.28"/>
+  <circle cx="620" cy="120" r="42" fill="#D9A441" fill-opacity="0.55"/>
+  <!-- Distant Sahyadri hills -->
+  <path d="M0 320 C120 265, 220 285, 340 250 C470 212, 590 255, 800 225 L800 540 L0 540 Z" fill="#456B3A" fill-opacity="0.18"/>
+  <path d="M0 355 C160 320, 320 340, 480 310 C620 285, 710 315, 800 298 L800 540 L0 540 Z" fill="#173F2B" fill-opacity="0.14"/>
+  <!-- Golden wheat field waves -->
+  <path d="M0 385 Q200 345 400 375 T800 360 L800 540 L0 540 Z" fill="#D9A441" fill-opacity="0.32"/>
+  <path d="M0 430 Q220 400 440 425 T800 410 L800 540 L0 540 Z" fill="#74513A" fill-opacity="0.2"/>
+  <!-- Wheat stalks left -->
+  <g stroke="#74513A" stroke-width="3" stroke-linecap="round">
+    <path d="M110 430 Q105 320 125 220"/>
+    <path d="M148 435 Q150 325 162 235"/>
+    <path d="M78 440 Q72 345 88 265"/>
+  </g>
+  <g fill="#D9A441" stroke="#74513A" stroke-width="1.5">
+    <ellipse cx="116" cy="245" rx="7" ry="14" transform="rotate(-24 116 245)"/>
+    <ellipse cx="132" cy="250" rx="7" ry="14" transform="rotate(22 132 250)"/>
+    <ellipse cx="112" cy="272" rx="7" ry="14" transform="rotate(-24 112 272)"/>
+    <ellipse cx="130" cy="277" rx="7" ry="14" transform="rotate(22 130 277)"/>
+    <ellipse cx="110" cy="300" rx="7" ry="14" transform="rotate(-24 110 300)"/>
+    <ellipse cx="128" cy="305" rx="7" ry="14" transform="rotate(22 128 305)"/>
+    <ellipse cx="154" cy="255" rx="6" ry="12" transform="rotate(-22 154 255)"/>
+    <ellipse cx="170" cy="260" rx="6" ry="12" transform="rotate(24 170 260)"/>
+    <ellipse cx="152" cy="282" rx="6" ry="12" transform="rotate(-22 152 282)"/>
+    <ellipse cx="168" cy="286" rx="6" ry="12" transform="rotate(24 168 286)"/>
+  </g>
+  <!-- Traditional stone chakki mill center -->
+  <ellipse cx="400" cy="405" rx="155" ry="42" fill="#242820" fill-opacity="0.16"/>
+  <ellipse cx="400" cy="378" rx="142" ry="38" fill="#74513A"/>
+  <ellipse cx="400" cy="368" rx="142" ry="38" fill="#9A7255"/>
+  <ellipse cx="400" cy="346" rx="124" ry="32" fill="#5D402D"/>
+  <ellipse cx="400" cy="336" rx="124" ry="32" fill="#C7B69B"/>
+  <ellipse cx="400" cy="336" rx="34" ry="11" fill="#74513A"/>
+  <!-- Wooden handle -->
+  <rect x="492" y="275" width="14" height="58" rx="7" fill="#173F2B"/>
+  <!-- Falling grain & milled flour mound -->
+  <ellipse cx="400" cy="336" rx="22" ry="7" fill="#D9A441"/>
+  <path d="M262 385 Q290 368 320 390 L345 415 L245 415 Z" fill="#FAF7EF"/>
+  <!-- Brass bowl with warm rotis on right -->
+  <ellipse cx="628" cy="410" rx="92" ry="26" fill="#242820" fill-opacity="0.14"/>
+  <path d="M542 365 C542 405, 714 405, 714 365 Z" fill="#173F2B"/>
+  <ellipse cx="628" cy="365" rx="86" ry="22" fill="#D9A441"/>
+  <!-- Stack of fresh rotis -->
+  <ellipse cx="628" cy="356" rx="68" ry="18" fill="#F2D7A0" stroke="#74513A" stroke-width="1.5"/>
+  <ellipse cx="624" cy="348" rx="66" ry="17" fill="#F7E3B5" stroke="#74513A" stroke-width="1.5"/>
+  <circle cx="605" cy="346" r="4" fill="#74513A" fill-opacity="0.45"/>
+  <circle cx="642" cy="351" r="5" fill="#74513A" fill-opacity="0.38"/>
+  <circle cx="626" cy="342" r="3" fill="#74513A" fill-opacity="0.4"/>
+  <!-- Subtle steam lines -->
+  <path d="M600 318 Q592 302 602 288" stroke="#74513A" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+  <path d="M628 312 Q620 295 630 280" stroke="#74513A" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+  <path d="M654 318 Q646 302 656 288" stroke="#74513A" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+</svg>
